@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="474" height="242" preserveAspectRatio="xMinYMin meet" viewBox="0 0 474 242" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="474" height="242"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-242)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="229" style="font-family: Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,458) scale(1,-1)">Coverage đã xác minh (%) • mỗi thanh là một tài liệu</text>
+			<text x="0" y="210" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,420) scale(1,-1)">A / thư mục 15</text>
+			<rect x="127" y="210" width="29.220028887818955" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="210" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,420) scale(1,-1)">11.459</text>
+			<text x="0" y="193" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,386) scale(1,-1)">B / thư mục 15</text>
+			<rect x="127" y="193" width="255.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="193" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,386) scale(1,-1)">100</text>
+			<text x="0" y="176" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,352) scale(1,-1)">A / thư mục 17</text>
+			<rect x="127" y="176" width="207.6428571428571" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="176" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,352) scale(1,-1)">81.429</text>
+			<text x="0" y="159" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,318) scale(1,-1)">B / thư mục 17</text>
+			<rect x="127" y="159" width="255.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="159" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,318) scale(1,-1)">100</text>
+			<text x="0" y="142" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,284) scale(1,-1)">A / thư mục 53</text>
+			<rect x="127" y="142" width="193.46608167397903" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="142" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,284) scale(1,-1)">75.869</text>
+			<text x="0" y="125" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,250) scale(1,-1)">B / thư mục 53</text>
+			<rect x="127" y="125" width="255.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="125" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,250) scale(1,-1)">100</text>
+			<text x="0" y="108" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,216) scale(1,-1)">A / thư mục 44</text>
+			<rect x="127" y="108" width="210.53710430721327" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="108" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,216) scale(1,-1)">82.564</text>
+			<text x="0" y="91" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,182) scale(1,-1)">B / thư mục 44</text>
+			<rect x="127" y="91" width="255.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="91" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,182) scale(1,-1)">100</text>
+			<text x="0" y="74" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,148) scale(1,-1)">A / thư mục 19</text>
+			<rect x="127" y="74" width="234.49823631316394" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="74" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,148) scale(1,-1)">91.96</text>
+			<text x="0" y="57" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,114) scale(1,-1)">B / thư mục 19</text>
+			<rect x="127" y="57" width="255.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="57" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,114) scale(1,-1)">100</text>
+			<text x="0" y="40" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,80) scale(1,-1)">A / thư mục 22</text>
+			<rect x="127" y="40" width="237.249364967843" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="40" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,80) scale(1,-1)">93.039</text>
+			<text x="0" y="23" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">B / thư mục 22</text>
+			<rect x="127" y="23" width="255.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="23" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">100</text>
+		</g>
+	</g>
+</svg>

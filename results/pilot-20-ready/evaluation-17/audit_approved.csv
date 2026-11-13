@@ -1,0 +1,7 @@
+﻿"document_id","method","metric","item","evidence","verdict","reviewer_id","status","run_id"
+"src-bc709ad16c532acd","A","recognition","main-art2-cl2-a","[""main"", [""Điều 2"", ""Khoản 2"", ""Điểm a""], ""main-art2-cl2""]","0","Trang","approved","pilot-20-ready"
+"src-bc709ad16c532acd","A","address","main-art2-cl2-a","[""main"", [""Điều 2"", ""Khoản 2"", ""Điểm a""], ""main-art2-cl2""]","0","Trang","approved","pilot-20-ready"
+"src-bc709ad16c532acd","A","parent","main-art2-cl2-a","[""main"", [""Điều 2"", ""Khoản 2"", ""Điểm a""], ""main-art2-cl2""]","0","Trang","approved","pilot-20-ready"
+"src-bc709ad16c532acd","B","recognition","main-art2-cl2-a","[""main"", [""Điều 2"", ""Khoản 2"", ""Điểm a""], ""main-art2-cl2""]","0","Trang","approved","pilot-20-ready"
+"src-bc709ad16c532acd","B","address","main-art2-cl2-a","[""main"", [""Điều 2"", ""Khoản 2"", ""Điểm a""], ""main-art2-cl2""]","0","Trang","approved","pilot-20-ready"
+"src-bc709ad16c532acd","B","parent","main-art2-cl2-a","[""main"", [""Điều 2"", ""Khoản 2"", ""Điểm a""], ""main-art2-cl2""]","0","Trang","approved","pilot-20-ready"

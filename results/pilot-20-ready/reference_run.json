@@ -1,0 +1,35 @@
+{
+  "run_id": "pilot-20-ready",
+  "time": "20261113T131806832426Z",
+  "seed": 1011,
+  "checkouts": {
+    "A": {
+      "path": "D:\\Trang\\TilLegal (Legal AI)\\tillegal-chunking-benchmark\\vendor\\tillegal-a",
+      "commit": "78708bfb302b9e5db207360341599929a233913e",
+      "dirty": "",
+      "remote": "https://github.com/Legally-Illigal/tillegal-ai.git"
+    },
+    "B": {
+      "path": "D:\\Trang\\TilLegal (Legal AI)\\tillegal-chunking-benchmark\\vendor\\tillegal-b",
+      "commit": "adcc686481bad28db9ac3d98885fdcb3080909dd",
+      "dirty": "",
+      "remote": "https://github.com/Legally-Illigal/tillegal-ai.git"
+    }
+  },
+  "native": {
+    "A": "480; E5 passage: + special tokens, untruncated",
+    "B": "1800 chars"
+  },
+  "measurement": "E5 without special tokens or prefix",
+  "tokenizer": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+  "selection": {
+    "previous_run": "D:\\Trang\\TilLegal (Legal AI)\\tillegal-chunking-benchmark\\runs\\pilot-1011",
+    "total": 20,
+    "retained": 6,
+    "seed": 1011,
+    "policy": "Giữ lịch cũ; shuffle DOCX seed cố định, tránh trùng nhóm thư mục đề xuất"
+  },
+  "exclusions": "Whitespace only after DOCX body extraction; all scheduled attempts retained",
+  "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+  "os": "Windows-11-10.0.26100-SP0"
+}

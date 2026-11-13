@@ -1,0 +1,68 @@
+[
+ {
+  "document_id": "src-bc709ad16c532acd",
+  "method": "A",
+  "metric": "recognition",
+  "item": "main-art2-cl2-a",
+  "evidence": "[\"main\", [\"Điều 2\", \"Khoản 2\", \"Điểm a\"], \"main-art2-cl2\"]",
+  "verdict": "0",
+  "reviewer_id": "Trang",
+  "status": "approved",
+  "run_id": "pilot-20-ready"
+ },
+ {
+  "document_id": "src-bc709ad16c532acd",
+  "method": "A",
+  "metric": "address",
+  "item": "main-art2-cl2-a",
+  "evidence": "[\"main\", [\"Điều 2\", \"Khoản 2\", \"Điểm a\"], \"main-art2-cl2\"]",
+  "verdict": "0",
+  "reviewer_id": "Trang",
+  "status": "approved",
+  "run_id": "pilot-20-ready"
+ },
+ {
+  "document_id": "src-bc709ad16c532acd",
+  "method": "A",
+  "metric": "parent",
+  "item": "main-art2-cl2-a",
+  "evidence": "[\"main\", [\"Điều 2\", \"Khoản 2\", \"Điểm a\"], \"main-art2-cl2\"]",
+  "verdict": "0",
+  "reviewer_id": "Trang",
+  "status": "approved",
+  "run_id": "pilot-20-ready"
+ },
+ {
+  "document_id": "src-bc709ad16c532acd",
+  "method": "B",
+  "metric": "recognition",
+  "item": "main-art2-cl2-a",
+  "evidence": "[\"main\", [\"Điều 2\", \"Khoản 2\", \"Điểm a\"], \"main-art2-cl2\"]",
+  "verdict": "0",
+  "reviewer_id": "Trang",
+  "status": "approved",
+  "run_id": "pilot-20-ready"
+ },
+ {
+  "document_id": "src-bc709ad16c532acd",
+  "method": "B",
+  "metric": "address",
+  "item": "main-art2-cl2-a",
+  "evidence": "[\"main\", [\"Điều 2\", \"Khoản 2\", \"Điểm a\"], \"main-art2-cl2\"]",
+  "verdict": "0",
+  "reviewer_id": "Trang",
+  "status": "approved",
+  "run_id": "pilot-20-ready"
+ },
+ {
+  "document_id": "src-bc709ad16c532acd",
+  "method": "B",
+  "metric": "parent",
+  "item": "main-art2-cl2-a",
+  "evidence": "[\"main\", [\"Điều 2\", \"Khoản 2\", \"Điểm a\"], \"main-art2-cl2\"]",
+  "verdict": "0",
+  "reviewer_id": "Trang",
+  "status": "approved",
+  "run_id": "pilot-20-ready"
+ }
+]

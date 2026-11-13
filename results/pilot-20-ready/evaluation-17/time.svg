@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="474" height="72" preserveAspectRatio="xMinYMin meet" viewBox="0 0 474 72" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="474" height="72"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-72)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="59" style="font-family: Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,118) scale(1,-1)">Thời gian parser trung bình (giây/tài liệu)</text>
+			<text x="0" y="40" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,80) scale(1,-1)">A</text>
+			<rect x="127" y="40" width="255.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="40" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,80) scale(1,-1)">0.036</text>
+			<text x="0" y="23" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">B</text>
+			<rect x="127" y="23" width="127.5" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="23" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">0.018</text>
+		</g>
+	</g>
+</svg>

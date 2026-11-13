@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="474" height="208" preserveAspectRatio="xMinYMin meet" viewBox="0 0 474 208" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="474" height="208"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-208)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="195" style="font-family: Bold; font-size: 9px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,390) scale(1,-1)">Phân bố token E5 • số chunk (n=3442)</text>
+			<text x="0" y="176" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,352) scale(1,-1)">A / 0–64</text>
+			<rect x="127" y="176" width="171.97257383966246" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="176" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,352) scale(1,-1)">959</text>
+			<text x="0" y="159" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,318) scale(1,-1)">A / 65–128</text>
+			<rect x="127" y="159" width="114.0506329113924" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="159" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,318) scale(1,-1)">636</text>
+			<text x="0" y="142" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,284) scale(1,-1)">A / 129–256</text>
+			<rect x="127" y="142" width="23.31223628691984" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="142" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,284) scale(1,-1)">130</text>
+			<text x="0" y="125" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,250) scale(1,-1)">A / 257–480</text>
+			<rect x="127" y="125" width="1.4345991561181393" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="125" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,250) scale(1,-1)">8</text>
+			<text x="0" y="108" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,216) scale(1,-1)">A / &gt;480</text>
+			<rect x="127" y="108" width="0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,50%); fill-rule: evenodd;"/>
+			<text x="390" y="108" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,216) scale(1,-1)">0</text>
+			<text x="0" y="91" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,182) scale(1,-1)">B / 0–64</text>
+			<rect x="127" y="91" width="255.0" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="91" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,182) scale(1,-1)">1,422</text>
+			<text x="0" y="74" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,148) scale(1,-1)">B / 65–128</text>
+			<rect x="127" y="74" width="44.65189873417722" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="74" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,148) scale(1,-1)">249</text>
+			<text x="0" y="57" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,114) scale(1,-1)">B / 129–256</text>
+			<rect x="127" y="57" width="5.917721518987349" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="57" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,114) scale(1,-1)">33</text>
+			<text x="0" y="40" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,80) scale(1,-1)">B / 257–480</text>
+			<rect x="127" y="40" width="0.7172995780590696" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="40" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,80) scale(1,-1)">4</text>
+			<text x="0" y="23" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">B / &gt;480</text>
+			<rect x="127" y="23" width="0.17932489451476386" height="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(74%,43%,18%); fill-rule: evenodd;"/>
+			<text x="390" y="23" style="font-family: Body; font-size: 8px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,46) scale(1,-1)">1</text>
+		</g>
+	</g>
+</svg>

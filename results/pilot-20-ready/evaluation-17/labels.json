@@ -1,0 +1,26 @@
+[
+ {
+  "blind_id": "1ce8ff19d85a9e12e041",
+  "source": "a) Quyết định số 01/2023/QĐ-UBND ngày 04 tháng 01 năm 2023 của Ủy ban nhân dân tỉnh Hậu Giang ban hành Quy định tiêu chí bảo đảm yêu cầu phòng, chống thiên tai đối với công trình, nhà ở thuộc quyền sở hữu của hộ gia đình, cá nhân trên địa bàn tỉnh Hậu Giang;",
+  "outputs": "[{\"text\": \"ỦY BAN NHÂN DÂN > a) Quyết định số 01/2023/QĐ-UBND ngày 04 tháng 01 năm 2023 của Ủy ban nhân dân tỉnh Hậu Giang ban hành Quy định tiêu chí bảo đảm yêu cầu phòng, chống thiên tai đối với công trình, nhà ở thuộc quyền sở hữu của hộ gia đình, cá nhân trên địa bàn tỉnh Hậu Giang;\", \"node\": \"document\", \"ancestors\": []}]",
+  "label": "3",
+  "reviewer_id": "Trang",
+  "status": "approved",
+  "method": "A",
+  "document_id": "src-bc709ad16c532acd",
+  "unit_id": "main-art2-cl2-a",
+  "canonical_hash": "92abefab40c5a3df01aef2c245ac34bd4b6771f14ee48c437c40e1627ec8a2aa"
+ },
+ {
+  "blind_id": "14b13640f1e259c55c02",
+  "source": "a) Quyết định số 01/2023/QĐ-UBND ngày 04 tháng 01 năm 2023 của Ủy ban nhân dân tỉnh Hậu Giang ban hành Quy định tiêu chí bảo đảm yêu cầu phòng, chống thiên tai đối với công trình, nhà ở thuộc quyền sở hữu của hộ gia đình, cá nhân trên địa bàn tỉnh Hậu Giang;",
+  "outputs": "[{\"text\": \"a) Quyết định số 01/2023/QĐ-UBND ngày 04 tháng 01 năm 2023 của Ủy ban nhân dân tỉnh Hậu Giang ban hành Quy định tiêu chí bảo đảm yêu cầu phòng, chống thiên tai đối với công trình, nhà ở thuộc quyền sở hữu của hộ gia đình, cá nhân trên địa bàn tỉnh Hậu Giang;\", \"node\": \"node:4a68a03f37e32c5851db89f9b445d320924d9d4aa0181afb844fd06745ac3bf2\", \"ancestors\": [\"node:2cd758c4273c3342b2d361481a40c0678aa3976058913803cc0233b52745009b\"]}]",
+  "label": "3",
+  "reviewer_id": "Trang",
+  "status": "approved",
+  "method": "B",
+  "document_id": "src-bc709ad16c532acd",
+  "unit_id": "main-art2-cl2-a",
+  "canonical_hash": "92abefab40c5a3df01aef2c245ac34bd4b6771f14ee48c437c40e1627ec8a2aa"
+ }
+]
