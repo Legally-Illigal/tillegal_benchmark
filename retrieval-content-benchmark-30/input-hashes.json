@@ -1,0 +1,23 @@
+{
+  "pilot_original/build.py": "87fe8b8049a9b851420f9bc378936496cb1ab28ee2ebc3975645ed373d8d19dc",
+  "pilot_original/evaluate.py": "cc447b5ad9ab05afbb3fa229550d2a8e48e8f147a3ae3d612f2f189ab23e6539",
+  "pilot_original/gold.jsonl": "23dc3258009846344627b7ebdf970db10881c89e197cc8348dc3509396ac0ee5",
+  "pilot_original/manifest.json": "f069f5ba6b9deba0b8147f430bceccc7776a852882fed617f5361bea4fd38702",
+  "pilot_original/PILOT_30.md": "4a5126e40dd66a51995bc3845b5a23a04c65f6a5e9551aae849a56009834d884",
+  "pilot_original/questions.jsonl": "f02ac2eca274932692cfce4ce47565fee14c5e3f98dd1196a8ef8dae4d262296",
+  "pilot_original/README.md": "20d908c82a8b560efafa677a8fa4743a86faae910aa48169fc0a8c0a36fc0d38",
+  "pilot_original/TilLegal_Bao_cao_Pilot_Retrieval_30.pdf": "3d10da318c15e7c121051e981c110cfa23e6e8de9089b279a0bc9aa4d4fc4d6a",
+  "pilot_original/sources/17.md": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+  "pilot_original/sources/44.md": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+  "pilot_original/sources/9.md": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+  "imports/baseline-01/bm25.jsonl": "51a74090c54cf340ebd6be45b127f9255f75cf9f9d99d592d960a0d113fdef00",
+  "imports/baseline-01/corpus-audit.json": "befe974880e7e79f701d0c7892e7e3e21fedc0a2acaa1e63b8fa670f294f4e3e",
+  "imports/baseline-01/dense.jsonl": "fc814a0233f5fc9fe98d5c3ab53a10ae9870ac658b67e19b5dabbe249e0fa1cf",
+  "imports/baseline-01/hybrid.jsonl": "486213c845a98fb312fd3aa06251edea24bcf7d26c459a150bda664030c80731",
+  "imports/baseline-01/manifest.json": "3cacb5dd136b7ef554b6dd2eaa92b6606d72aed91523d567da34f2094cf9814f",
+  "imports/baseline-01/report.trial.json": "c63a9148a8ea5d893df865db286f9bb90517797298545e47bbfb1d3872939ff2",
+  "imports/baseline-01/report.trial.md": "33fb1ba5e8be081975ab10ec3c214514bc8a49e492157d852bec7e78f38c94e1",
+  "imports/baseline-01/snapshot.after.json": "fce42f04f5c343ffa0123eca12aa48f28e1694d4cebf33a456efde67a383125e",
+  "imports/baseline-01/snapshot.before.json": "5b50a75604b323cc0985e7eaf10015255c123e3da45399955ce096de0abdc6a8",
+  "imports/baseline-01/warmup.json": "3d0594959bb0b9a89348479c1ad2fc9e393e3b9503d89b0359304d40c6f7ad51"
+}

@@ -1,0 +1,12 @@
+{
+  "top_k": 20,
+  "as_of_date": "2026-12-18",
+  "allowed_usage_policies": [
+    "EXPERIMENTAL_ONLY"
+  ],
+  "hybrid": {
+    "bm25_candidates": 20,
+    "dense_candidates": 20,
+    "rrf_k": 60
+  }
+}

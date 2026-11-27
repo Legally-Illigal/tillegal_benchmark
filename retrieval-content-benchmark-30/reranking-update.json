@@ -1,0 +1,16 @@
+{
+  "updated_on": "2026-11-17 Asia/Saigon",
+  "retrieval_commit": "641cbbc5c89c28513f3359de00a33662e58a11a1",
+  "retrieval_branch": "feature/retrieval-bm25-dense-hybrid",
+  "benchmark_tests": 25,
+  "branch_retrieval_tests": 214,
+  "live_reranking_benchmark_run": false,
+  "reranker_checkpoint_present": false,
+  "files": {
+    "content_bench.py": "a586435c04bdded064b8a50221e86c0dbe541f0f21250a098a37cb6c09d8ec5a",
+    "legacy_support.py": "7e9f5f22d1e14c2b92399d8cae837a6ef1f152063df7ac2951e11c3319667da9",
+    "test_content.py": "fa27d33407f7cabd74a1d37bb3a157fe87c2a97106338e4b9dc828e8d9442d46",
+    "RERANKING.md": "e694710c7fa284268bb515c73a673c78a2562d627cd3027828d52f0140b495d5",
+    "branch-reranking.tar": "b72c48a4fc825821b54d6fbdf66133d2c5511b1c3f2c0dd39afcd9af033ce7a3"
+  }
+}

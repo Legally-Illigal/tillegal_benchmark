@@ -1,0 +1,1938 @@
+{
+  "schema_version": "content-span-v1",
+  "normalization_version": "vn-source-nfc-markdown-v1",
+  "offset_unit": "Unicode codepoints in sources/*.json text; half-open [start,end)",
+  "split": "pilot_dev",
+  "questions": [
+    {
+      "question_id": "TL-17-01",
+      "question": "Nhà tôi ở Cần Thơ gần bờ sông đã được cảnh báo sạt lở. Có được xây nhà tại đó không?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-01-4-1",
+          "document_key": "17",
+          "locator": "4/1",
+          "gold_passage": "1. Không xây dựng công trình, nhà ở tại khu vực có nguy cơ sạt lở đất, bao gồm khu vực lòng sông, ven sông và khu vực có địa hình, địa chất không bảo đảm an toàn đã được cơ quan có thẩm quyền cảnh báo, khuyến cáo.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "1. Không xây dựng công trình, nhà ở tại khu vực có nguy cơ sạt lở đất, bao gồm khu vực lòng sông, ven sông và khu vực có địa hình, địa chất không bảo đảm an toàn đã được cơ quan có thẩm quyền cảnh báo, khuyến cáo.",
+                  "span": [
+                    2043,
+                    2256
+                  ],
+                  "candidate_spans": [
+                    [
+                      2043,
+                      2256
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/1"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:05.809629+00:00",
+            "payload_sha256": "514353e74eedc5a0821c6ded5ab916136d9e65c3c113b8e724c64e0ae03d5950"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-17-02",
+      "question": "Xây nhà trong vùng thường xuyên ngập ở Cần Thơ thì cao độ sàn phải dựa trên số liệu theo dõi trong bao nhiêu năm?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-02-4-2",
+          "document_key": "17",
+          "locator": "4/2",
+          "gold_passage": "2. Đối với khu vực thường xuyên xảy ra ngập lụt, công trình, nhà ở phải được thiết kế, xây dựng theo tiêu chí nhà kiên cố hoặc bán kiên cố, có khả năng chịu được các tác động của dòng chảy và áp lực nước; bảo đảm cao độ sàn sử dụng cao hơn mức ngập lụt cao nhất tại vị trí xây dựng, được xác định trên cơ sở số liệu quan trắc hoặc theo dõi trong thời gian từ 05 năm trở lên.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "2. Đối với khu vực thường xuyên xảy ra ngập lụt, công trình, nhà ở phải được thiết kế, xây dựng theo tiêu chí nhà kiên cố hoặc bán kiên cố, có khả năng chịu được các tác động của dòng chảy và áp lực nước; bảo đảm cao độ sàn sử dụng cao hơn mức ngập lụt cao nhất tại vị trí xây dựng, được xác định trên cơ sở số liệu quan trắc hoặc theo dõi trong thời gian từ 05 năm trở lên.",
+                  "span": [
+                    2257,
+                    2631
+                  ],
+                  "candidate_spans": [
+                    [
+                      2257,
+                      2631
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/2"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:06.200357+00:00",
+            "payload_sha256": "c451b8d52574111d47c962b3d825dc8d0f5b8a5f9cad56bca3303213a564d5e2"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-17-03",
+      "question": "Bồn nước và cục nóng điều hòa đặt trên cao ở nhà tại Cần Thơ cần được cố định thế nào để chống thiên tai?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-03-4-3",
+          "document_key": "17",
+          "locator": "4/3",
+          "gold_passage": "3. Bồn chứa nước trên cao, dàn nóng máy điều hòa nhiệt độ lắp đặt trên mái, tường ngoài công trình, hệ thống máy nước nóng năng lượng mặt trời trên mái và các thiết bị, công trình khác lắp đặt trên cao phải được gia cường, neo giữ chắc chắn, bảo đảm an toàn khi xảy ra thiên tai.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "3. Bồn chứa nước trên cao, dàn nóng máy điều hòa nhiệt độ lắp đặt trên mái, tường ngoài công trình, hệ thống máy nước nóng năng lượng mặt trời trên mái và các thiết bị, công trình khác lắp đặt trên cao phải được gia cường, neo giữ chắc chắn, bảo đảm an toàn khi xảy ra thiên tai.",
+                  "span": [
+                    2632,
+                    2911
+                  ],
+                  "candidate_spans": [
+                    [
+                      2632,
+                      2911
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/3"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:06.543765+00:00",
+            "payload_sha256": "b1b77cfaa362ab2f003b5df42189e70f85b736352a40434ccdcb45c8f229791a"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-17-04",
+      "question": "Nhà đang thi công ở Cần Thơ phải bảo đảm an toàn giàn giáo và các công trình bên cạnh như thế nào khi có thiên tai?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-04-4-4",
+          "document_key": "17",
+          "locator": "4/4",
+          "gold_passage": "4. Đối với công trình, nhà ở đang thi công, phải có phương án bảo đảm an toàn cho người, thiết bị, công trình và các công trình lân cận; thực hiện neo giữ, gia cố giàn giáo, lưới bao che, hàng rào tôn, cần trục tháp, máy nâng chuyển và các thiết bị thi công trên cao khác (nếu có), bảo đảm an toàn khi xảy ra thiên tai.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "4. Đối với công trình, nhà ở đang thi công, phải có phương án bảo đảm an toàn cho người, thiết bị, công trình và các công trình lân cận; thực hiện neo giữ, gia cố giàn giáo, lưới bao che, hàng rào tôn, cần trục tháp, máy nâng chuyển và các thiết bị thi công trên cao khác (nếu có), bảo đảm an toàn khi xảy ra thiên tai.",
+                  "span": [
+                    2912,
+                    3231
+                  ],
+                  "candidate_spans": [
+                    [
+                      2912,
+                      3231
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/4"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:06.871095+00:00",
+            "payload_sha256": "6440a5d04e4f686fa77b9c4b22449c365256c541558ad85182f1f248b4b8ac7b"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-17-05",
+      "question": "Nhà cũ tại Cần Thơ chưa có chống sét nhưng được yêu cầu lắp bổ sung thì phải làm gì, và hệ thống phải có những bộ phận nào?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-05-5-1",
+          "document_key": "17",
+          "locator": "5/1",
+          "gold_passage": "1. Công trình, nhà ở hiện hữu chưa có hệ thống chống sét nhưng thuộc trường hợp phải lắp đặt theo quy định hoặc theo yêu cầu của cơ quan có thẩm quyền thì phải được lắp đặt bổ sung hệ thống chống sét.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "1. Công trình, nhà ở hiện hữu chưa có hệ thống chống sét nhưng thuộc trường hợp phải lắp đặt theo quy định hoặc theo yêu cầu của cơ quan có thẩm quyền thì phải được lắp đặt bổ sung hệ thống chống sét.",
+                  "span": [
+                    3295,
+                    3495
+                  ],
+                  "candidate_spans": [
+                    [
+                      3295,
+                      3495
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "5/1"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:07.186928+00:00",
+            "payload_sha256": "c7211bfbf17c205b7001a8c927f08531dde575d6d0884ba17b4d86ce7d5bda71"
+          }
+        },
+        {
+          "group_id": "TL-17-05-5-3",
+          "document_key": "17",
+          "locator": "5/3",
+          "gold_passage": "3. Hệ thống chống sét quy định tại khoản 1 và khoản 2 Điều này phải có đầy đủ các bộ phận cơ bản theo Điều 10 TCVN 9385:2012, bao gồm: bộ phận thu sét, bộ phận dây xuống, các mối nối, điểm kiểm tra đo đạc, bộ phận dây dẫn nối đất và bộ phận cực nối đất.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "3. Hệ thống chống sét quy định tại khoản 1 và khoản 2 Điều này phải có đầy đủ các bộ phận cơ bản theo Điều 10 TCVN 9385:2012, bao gồm: bộ phận thu sét, bộ phận dây xuống, các mối nối, điểm kiểm tra đo đạc, bộ phận dây dẫn nối đất và bộ phận cực nối đất.",
+                  "span": [
+                    3850,
+                    4103
+                  ],
+                  "candidate_spans": [
+                    [
+                      3850,
+                      4103
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "5/3"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:07.186928+00:00",
+            "payload_sha256": "abd5747c5612b3d537c8e2b7a96893ff05b8e55fcf1ba01fa85f5ea8089960f3"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-17-06",
+      "question": "Nhà hiện hữu ở Cần Thơ có cửa dễ bị nước tràn vào thì chủ nhà có thể thực hiện những biện pháp chống ngập nào?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-06-6-1",
+          "document_key": "17",
+          "locator": "6/1",
+          "gold_passage": "1. Đối với công trình, nhà ở hiện hữu, tại các vị trí có nguy cơ nước tràn vào, chủ sở hữu phải chủ động áp dụng các biện pháp phù hợp để ngăn nước, chống ngập như sử dụng bao cát, ván gỗ, vật liệu phù hợp để chắn nước; xây dựng tường chắn, nâng nền, lắp đặt máy bơm hút nước hoặc thực hiện các biện pháp khác phù hợp với điều kiện thực tế, bảo đảm an toàn cho người và tài sản.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "1. Đối với công trình, nhà ở hiện hữu, tại các vị trí có nguy cơ nước tràn vào, chủ sở hữu phải chủ động áp dụng các biện pháp phù hợp để ngăn nước, chống ngập như sử dụng bao cát, ván gỗ, vật liệu phù hợp để chắn nước; xây dựng tường chắn, nâng nền, lắp đặt máy bơm hút nước hoặc thực hiện các biện pháp khác phù hợp với điều kiện thực tế, bảo đảm an toàn cho người và tài sản.",
+                  "span": [
+                    4196,
+                    4574
+                  ],
+                  "candidate_spans": [
+                    [
+                      4196,
+                      4574
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "6/1"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:07.538930+00:00",
+            "payload_sha256": "580a8c6c195fa3eec8a7ad8b2c6b2a28454607be27623e35f4f3fb7cefbb3259"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-17-07",
+      "question": "Tôi xây nhà mới ven rạch ở Cần Thơ, ngoài đê bao và nơi chưa có quy hoạch. Cao độ nền đất dân dụng phải cao hơn mực nước ngập tính toán bao nhiêu?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-07-6-2-b",
+          "document_key": "17",
+          "locator": "6/2/b",
+          "gold_passage": "b) Đối với công trình, nhà ở nằm ngoài phạm vi bảo vệ đê bao, ven sông, rạch hoặc tại khu vực chưa có công trình đê điều, phải tuân thủ cao độ nền theo quy hoạch đã được phê duyệt. Trường hợp khu vực chưa có quy hoạch, cao độ nền khống chế tối thiểu tại khu vực xây dựng công trình phải cao hơn mực nước ngập tính toán ít nhất 0,3 m đối với đất dân dụng, theo QCVN 01:2021/BXD ban hành kèm theo Thông tư số 01/2021/TT-BXD của Bộ trưởng Bộ Xây dựng.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "b) Đối với công trình, nhà ở nằm ngoài phạm vi bảo vệ đê bao, ven sông, rạch hoặc tại khu vực chưa có công trình đê điều, phải tuân thủ cao độ nền theo quy hoạch đã được phê duyệt. Trường hợp khu vực chưa có quy hoạch, cao độ nền khống chế tối thiểu tại khu vực xây dựng công trình phải cao hơn mực nước ngập tính toán ít nhất 0,3 m đối với đất dân dụng, theo QCVN 01:2021/BXD ban hành kèm theo Thông tư số 01/2021/TT-BXD của Bộ trưởng Bộ Xây dựng.",
+                  "span": [
+                    4782,
+                    5230
+                  ],
+                  "candidate_spans": [
+                    [
+                      4782,
+                      5230
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "6/2/b"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:07.876642+00:00",
+            "payload_sha256": "4ab121fb83357e51638af3d34aa240aac8886fb763682c989892db78c6bcf9b2"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-17-08",
+      "question": "Nhà ở Cần Thơ có dấu hiệu sụt lún gây mất an toàn có được ở tiếp không, và việc gia cố bị giới hạn thế nào?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-08-7-2",
+          "document_key": "17",
+          "locator": "7/2",
+          "gold_passage": "2. Các biện pháp gia cố phải bảo đảm an toàn, không làm gia tăng tải trọng vượt quá khả năng chịu lực hoặc gây mất ổn định công trình, nhà ở và các công trình lân cận.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "2. Các biện pháp gia cố phải bảo đảm an toàn, không làm gia tăng tải trọng vượt quá khả năng chịu lực hoặc gây mất ổn định công trình, nhà ở và các công trình lân cận.",
+                  "span": [
+                    5492,
+                    5659
+                  ],
+                  "candidate_spans": [
+                    [
+                      5492,
+                      5659
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "7/2"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:08.209107+00:00",
+            "payload_sha256": "46005d38927e904300e31eed3e7e646fde136893f2d21680ad18c4353a228210"
+          }
+        },
+        {
+          "group_id": "TL-17-08-7-3",
+          "document_key": "17",
+          "locator": "7/3",
+          "gold_passage": "3. Không tiếp tục sử dụng công trình, nhà ở hiện hữu có dấu hiệu sạt lở, sụt lún đất gây mất an toàn cho đến khi được kiểm tra, đánh giá và xử lý, khắc phục theo yêu cầu của cơ quan có thẩm quyền.\n\nChương III\n\nTỔ CHỨC THỰC HIỆN",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "3. Không tiếp tục sử dụng công trình, nhà ở hiện hữu có dấu hiệu sạt lở, sụt lún đất gây mất an toàn cho đến khi được kiểm tra, đánh giá và xử lý, khắc phục theo yêu cầu của cơ quan có thẩm quyền.\n\nChương III\n\nTỔ CHỨC THỰC HIỆN",
+                  "span": [
+                    5660,
+                    5885
+                  ],
+                  "candidate_spans": [
+                    [
+                      5660,
+                      5885
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "7/3"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:08.209107+00:00",
+            "payload_sha256": "1f8803c9fed5599aefe03c98e1dca4e3b96faa3da66794dc64244e97c79b0a32"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-17-09",
+      "question": "Ở Cần Thơ, đơn vị nào biên soạn tài liệu hướng dẫn tiêu chí phòng chống thiên tai cho nhà ở và tổ chức bồi dưỡng kỹ năng đánh giá?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-09-8-2-b",
+          "document_key": "17",
+          "locator": "8/2/b",
+          "gold_passage": "b) Biên soạn tài liệu hướng dẫn thực hiện các tiêu chí bảo đảm yêu cầu phòng, chống thiên tai đối với công trình, nhà ở trên địa bàn thành phố.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "b) Biên soạn tài liệu hướng dẫn thực hiện các tiêu chí bảo đảm yêu cầu phòng, chống thiên tai đối với công trình, nhà ở trên địa bàn thành phố.",
+                  "span": [
+                    6825,
+                    6968
+                  ],
+                  "candidate_spans": [
+                    [
+                      6825,
+                      6968
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "8/2/b"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:08.711426+00:00",
+            "payload_sha256": "a63e34cb9f4d134287884b7ca784d06c33066c7ce7988edab7b92af6bf82a96a"
+          }
+        },
+        {
+          "group_id": "TL-17-09-8-2-c",
+          "document_key": "17",
+          "locator": "8/2/c",
+          "gold_passage": "c) Tổ chức đào tạo, bồi dưỡng nghiệp vụ, kỹ năng đánh giá việc bảo đảm yêu cầu phòng, chống thiên tai đối với công trình, nhà ở theo chức năng, nhiệm vụ được giao.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "c) Tổ chức đào tạo, bồi dưỡng nghiệp vụ, kỹ năng đánh giá việc bảo đảm yêu cầu phòng, chống thiên tai đối với công trình, nhà ở theo chức năng, nhiệm vụ được giao.",
+                  "span": [
+                    6969,
+                    7132
+                  ],
+                  "candidate_spans": [
+                    [
+                      6969,
+                      7132
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "8/2/c"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:08.711426+00:00",
+            "payload_sha256": "e12dcef1562c8f176c1a375307bd32a822cb0e2ab8ff49fc79d7be3693f406cd"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-17-10",
+      "question": "Chủ nhà ở Cần Thơ phải làm gì trước mùa mưa bão và sau mỗi đợt thiên tai?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-17-10-10-5",
+          "document_key": "17",
+          "locator": "10/5",
+          "gold_passage": "5. Chủ động gia cố, giằng chống, bảo đảm an toàn công trình, nhà ở trước mùa mưa, bão. Sau mỗi đợt thiên tai, kiểm tra tình trạng công trình, nhà ở để kịp thời sửa chữa, gia cố và khắc phục hư hỏng; phối hợp thực hiện các hoạt động khắc phục hậu quả thiên tai tại cộng đồng.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-17",
+                  "source": {
+                    "source_key": "pilot-17",
+                    "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+                    "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+                  },
+                  "text": "5. Chủ động gia cố, giằng chống, bảo đảm an toàn công trình, nhà ở trước mùa mưa, bão. Sau mỗi đợt thiên tai, kiểm tra tình trạng công trình, nhà ở để kịp thời sửa chữa, gia cố và khắc phục hư hỏng; phối hợp thực hiện các hoạt động khắc phục hậu quả thiên tai tại cộng đồng.",
+                  "span": [
+                    11561,
+                    11835
+                  ],
+                  "candidate_spans": [
+                    [
+                      11561,
+                      11835
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "10/5"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:09.157233+00:00",
+            "payload_sha256": "3bb4ee9e04a6610bba9c2330f294db717ee625ab3d3b31af8f8537dcad5b1d81"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-01",
+      "question": "Tại Đồng Tháp, cơ quan nào tiếp nhận và thẩm tra hồ sơ xin văn bản cho phép doanh nhân sử dụng thẻ APEC?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-01-3-1",
+          "document_key": "44",
+          "locator": "3/1",
+          "gold_passage": "1. T iếp nhận hồ sơ đề nghị cấp văn bản cho phép doanh nhân sử dụng thẻ ABTC, thẩm tra, tổng hợp hồ sơ đề nghị cho phép sử dụng thẻ ABTC bảo đảm đúng quy định, chặt chẽ, kịp thời.\n\na) Đối với các hồ sơ đề nghị là doanh nhân thuộc đối tượng quy định tại điểm d khoản 1 Điều 9 Quyết định số 28/2026/QĐ-TTg, trong thời hạn 06 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Sở Công Thương xem xét, trình Chủ tịch Ủy ban nhân dân tỉnh ban hành văn bản đồng ý cho phép sử dụng thẻ ABTC hoặc thông báo bằng văn bản nêu rõ lý do không giải quyết hồ sơ đối với trường hợp doanh nhân không đủ điều kiện theo quy định tại Điều 11 Quyết định số 28/2026/QĐ-TTg.\n\nb) Đối với các hồ sơ đề nghị là doanh nhân thuộc điểm d, điểm đ khoản 2 Điều 9 Quyết định số 28/2026/QĐ-TTg, trong thời hạn 02 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ, Sở Công Thương có trách nhiệm gửi văn bản lấy ý kiến các cơ quan có liên quan (các cơ quan thuế, hải quan, bảo hiểm, công an) để xác minh những thông tin liên quan đến doanh nghiệp và doanh nhân đề nghị cho phép sử dụng thẻ ABTC; t rên cơ sở xác minh của các cơ quan thuế, hải quan, bảo hiểm, công an và xét năng lực sản xuất kinh doanh, khả năng, kế hoạch hợp tác của doanh nghiệp với đối tác của nền kinh tế thành viên APEC, trong thời hạn 03 ngày làm việc, xem xét, trình Chủ tịch Ủy ban nhân dân tỉnh ban hành văn bản đồng ý cho phép doanh nhân được sử dụng thẻ ABTC đối với trường hợp đủ điều kiện hoặc trả lại hồ sơ và thông báo bằng văn bản nêu rõ lý do không giải quyết hồ sơ đối với trường hợp không đủ điều kiện theo Điều 13 Quyết định số 28/2026/QĐ-TTg.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "1. T iếp nhận hồ sơ đề nghị cấp văn bản cho phép doanh nhân sử dụng thẻ ABTC, thẩm tra, tổng hợp hồ sơ đề nghị cho phép sử dụng thẻ ABTC bảo đảm đúng quy định, chặt chẽ, kịp thời.\n\na) Đối với các hồ sơ đề nghị là doanh nhân thuộc đối tượng quy định tại điểm d khoản 1 Điều 9 Quyết định số 28/2026/QĐ-TTg, trong thời hạn 06 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Sở Công Thương xem xét, trình Chủ tịch Ủy ban nhân dân tỉnh ban hành văn bản đồng ý cho phép sử dụng thẻ ABTC hoặc thông báo bằng văn bản nêu rõ lý do không giải quyết hồ sơ đối với trường hợp doanh nhân không đủ điều kiện theo quy định tại Điều 11 Quyết định số 28/2026/QĐ-TTg.\n\nb) Đối với các hồ sơ đề nghị là doanh nhân thuộc điểm d, điểm đ khoản 2 Điều 9 Quyết định số 28/2026/QĐ-TTg, trong thời hạn 02 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ, Sở Công Thương có trách nhiệm gửi văn bản lấy ý kiến các cơ quan có liên quan (các cơ quan thuế, hải quan, bảo hiểm, công an) để xác minh những thông tin liên quan đến doanh nghiệp và doanh nhân đề nghị cho phép sử dụng thẻ ABTC; t rên cơ sở xác minh của các cơ quan thuế, hải quan, bảo hiểm, công an và xét năng lực sản xuất kinh doanh, khả năng, kế hoạch hợp tác của doanh nghiệp với đối tác của nền kinh tế thành viên APEC, trong thời hạn 03 ngày làm việc, xem xét, trình Chủ tịch Ủy ban nhân dân tỉnh ban hành văn bản đồng ý cho phép doanh nhân được sử dụng thẻ ABTC đối với trường hợp đủ điều kiện hoặc trả lại hồ sơ và thông báo bằng văn bản nêu rõ lý do không giải quyết hồ sơ đối với trường hợp không đủ điều kiện theo Điều 13 Quyết định số 28/2026/QĐ-TTg.",
+                  "span": [
+                    3501,
+                    5089
+                  ],
+                  "candidate_spans": [
+                    [
+                      3501,
+                      5089
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "3/1"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:09.560450+00:00",
+            "payload_sha256": "33c85aa48ad5cf6a61107c16abd530f5c6abedc6d1b011a0cea0c767bfe9f6a8"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-02",
+      "question": "Hồ sơ thẻ ABTC tại Đồng Tháp thuộc điểm d khoản 1 Điều 9 Quyết định 28/2026/QĐ-TTg được Sở Công Thương xử lý trong bao nhiêu ngày làm việc khi đã hợp lệ?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-02-3-1-a",
+          "document_key": "44",
+          "locator": "3/1/a",
+          "gold_passage": "a) Đối với các hồ sơ đề nghị là doanh nhân thuộc đối tượng quy định tại điểm d khoản 1 Điều 9 Quyết định số 28/2026/QĐ-TTg, trong thời hạn 06 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Sở Công Thương xem xét, trình Chủ tịch Ủy ban nhân dân tỉnh ban hành văn bản đồng ý cho phép sử dụng thẻ ABTC hoặc thông báo bằng văn bản nêu rõ lý do không giải quyết hồ sơ đối với trường hợp doanh nhân không đủ điều kiện theo quy định tại Điều 11 Quyết định số 28/2026/QĐ-TTg.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "a) Đối với các hồ sơ đề nghị là doanh nhân thuộc đối tượng quy định tại điểm d khoản 1 Điều 9 Quyết định số 28/2026/QĐ-TTg, trong thời hạn 06 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Sở Công Thương xem xét, trình Chủ tịch Ủy ban nhân dân tỉnh ban hành văn bản đồng ý cho phép sử dụng thẻ ABTC hoặc thông báo bằng văn bản nêu rõ lý do không giải quyết hồ sơ đối với trường hợp doanh nhân không đủ điều kiện theo quy định tại Điều 11 Quyết định số 28/2026/QĐ-TTg.",
+                  "span": [
+                    3681,
+                    4148
+                  ],
+                  "candidate_spans": [
+                    [
+                      3681,
+                      4148
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "3/1/a"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:10.027663+00:00",
+            "payload_sha256": "ce589d15661dcd508db890934dd788228ec3658c087574d21ceb7767f7974f84"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-03",
+      "question": "Với hồ sơ ABTC thuộc điểm d, đ khoản 2 Điều 9 Quyết định 28/2026/QĐ-TTg ở Đồng Tháp, thời hạn gửi lấy ý kiến và thời hạn xem xét trên cơ sở xác minh là bao lâu?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-03-3-1-b",
+          "document_key": "44",
+          "locator": "3/1/b",
+          "gold_passage": "b) Đối với các hồ sơ đề nghị là doanh nhân thuộc điểm d, điểm đ khoản 2 Điều 9 Quyết định số 28/2026/QĐ-TTg, trong thời hạn 02 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ, Sở Công Thương có trách nhiệm gửi văn bản lấy ý kiến các cơ quan có liên quan (các cơ quan thuế, hải quan, bảo hiểm, công an) để xác minh những thông tin liên quan đến doanh nghiệp và doanh nhân đề nghị cho phép sử dụng thẻ ABTC; t rên cơ sở xác minh của các cơ quan thuế, hải quan, bảo hiểm, công an và xét năng lực sản xuất kinh doanh, khả năng, kế hoạch hợp tác của doanh nghiệp với đối tác của nền kinh tế thành viên APEC, trong thời hạn 03 ngày làm việc, xem xét, trình Chủ tịch Ủy ban nhân dân tỉnh ban hành văn bản đồng ý cho phép doanh nhân được sử dụng thẻ ABTC đối với trường hợp đủ điều kiện hoặc trả lại hồ sơ và thông báo bằng văn bản nêu rõ lý do không giải quyết hồ sơ đối với trường hợp không đủ điều kiện theo Điều 13 Quyết định số 28/2026/QĐ-TTg.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "b) Đối với các hồ sơ đề nghị là doanh nhân thuộc điểm d, điểm đ khoản 2 Điều 9 Quyết định số 28/2026/QĐ-TTg, trong thời hạn 02 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ, Sở Công Thương có trách nhiệm gửi văn bản lấy ý kiến các cơ quan có liên quan (các cơ quan thuế, hải quan, bảo hiểm, công an) để xác minh những thông tin liên quan đến doanh nghiệp và doanh nhân đề nghị cho phép sử dụng thẻ ABTC; t rên cơ sở xác minh của các cơ quan thuế, hải quan, bảo hiểm, công an và xét năng lực sản xuất kinh doanh, khả năng, kế hoạch hợp tác của doanh nghiệp với đối tác của nền kinh tế thành viên APEC, trong thời hạn 03 ngày làm việc, xem xét, trình Chủ tịch Ủy ban nhân dân tỉnh ban hành văn bản đồng ý cho phép doanh nhân được sử dụng thẻ ABTC đối với trường hợp đủ điều kiện hoặc trả lại hồ sơ và thông báo bằng văn bản nêu rõ lý do không giải quyết hồ sơ đối với trường hợp không đủ điều kiện theo Điều 13 Quyết định số 28/2026/QĐ-TTg.",
+                  "span": [
+                    4149,
+                    5089
+                  ],
+                  "candidate_spans": [
+                    [
+                      4149,
+                      5089
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "3/1/b"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:10.466466+00:00",
+            "payload_sha256": "af662773a8b2c08fde005951045079cefec571d0fa896ca28931e34096222d37"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-04",
+      "question": "Cơ quan nào ở Đồng Tháp kiểm tra tình trạng pháp lý và thời gian hoạt động liên tục của doanh nghiệp xin thẻ APEC?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-04-4-1",
+          "document_key": "44",
+          "locator": "4/1",
+          "gold_passage": "1. Sở Tài chính\n\nKiểm tra, cung cấp thông tin về tình trạng pháp lý, thời gian hoạt động của doanh nghiệp (doanh nghiệp đã hoạt động liên tục từ 24 tháng trở lên theo khoản 2 Điều 8 Quyết định số 28/2026/QĐ-TTg).",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "1. Sở Tài chính\n\nKiểm tra, cung cấp thông tin về tình trạng pháp lý, thời gian hoạt động của doanh nghiệp (doanh nghiệp đã hoạt động liên tục từ 24 tháng trở lên theo khoản 2 Điều 8 Quyết định số 28/2026/QĐ-TTg).",
+                  "span": [
+                    5772,
+                    5983
+                  ],
+                  "candidate_spans": [
+                    [
+                      5772,
+                      5983
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/1"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:10.873106+00:00",
+            "payload_sha256": "9c7ddf63ec368fc8d9aa7eeacc2e454d5066ee904d5b76d9cbc6bafc8b77d50d"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-05",
+      "question": "Khi xét thẻ APEC tại Đồng Tháp, cơ quan nào cung cấp thông tin xuất nhập cảnh của doanh nhân và phối hợp kiểm tra việc sử dụng thẻ?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-05-4-2-a",
+          "document_key": "44",
+          "locator": "4/2/a",
+          "gold_passage": "a) Cung cấp tình hình chấp hành pháp luật của doanh nghiệp, doanh nhân đề nghị cho phép sử dụng thẻ ABTC tại địa phương; thông tin liên quan đến xuất cảnh, nhập cảnh; việc chấp hành các quy định liên quan đến sử dụng thẻ ABTC của doanh nhân (đối với cấp lại).",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "a) Cung cấp tình hình chấp hành pháp luật của doanh nghiệp, doanh nhân đề nghị cho phép sử dụng thẻ ABTC tại địa phương; thông tin liên quan đến xuất cảnh, nhập cảnh; việc chấp hành các quy định liên quan đến sử dụng thẻ ABTC của doanh nhân (đối với cấp lại).",
+                  "span": [
+                    6000,
+                    6259
+                  ],
+                  "candidate_spans": [
+                    [
+                      6000,
+                      6259
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/2/a"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:11.291000+00:00",
+            "payload_sha256": "992e894505a2f77241400ef14142042f5ad15b3230e37bcfb46663f9f759d8e3"
+          }
+        },
+        {
+          "group_id": "TL-44-05-4-2-b",
+          "document_key": "44",
+          "locator": "4/2/b",
+          "gold_passage": "b) Phối hợp với Sở Công Thương và các cơ quan có liên quan trong công tác kiểm tra, giám sát việc sử dụng thẻ ABTC trên địa bàn tỉnh.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "b) Phối hợp với Sở Công Thương và các cơ quan có liên quan trong công tác kiểm tra, giám sát việc sử dụng thẻ ABTC trên địa bàn tỉnh.",
+                  "span": [
+                    6260,
+                    6393
+                  ],
+                  "candidate_spans": [
+                    [
+                      6260,
+                      6393
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/2/b"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:11.291000+00:00",
+            "payload_sha256": "5d935d6dba3b58fd21a81e150371a9201a5626b9de816f475852a31c39ef0ae5"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-06",
+      "question": "Để xét thẻ ABTC tại Đồng Tháp, bảo hiểm xã hội kiểm tra nghĩa vụ của doanh nghiệp trong khoảng thời gian nào và thời gian đóng của doanh nhân theo chức vụ tối thiểu bao lâu?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-06-4-3",
+          "document_key": "44",
+          "locator": "4/3",
+          "gold_passage": "3.  Bảo hiểm xã hội tỉnh\n\nKiểm tra, cung cấp thông tin về tình hình chấp hành nghĩa vụ bảo hiểm xã hội của doanh nghiệp trong 12 tháng gần nhất và quá trình đóng bảo hiểm xã hội của doanh nhân tính đến thời điểm cho phép sử dụng thẻ ABTC; thời gian đóng bảo hiểm xã hội của doanh nhân với chức vụ đề ngh ị cấp thẻ tối thiểu là 06 tháng; Đôn đốc, kiểm tra các trường hợp: doanh nhân không thuộc đối tượng phải tham gia bảo hiểm xã hội bắt buộc; không còn trong độ tuổi tham gia bảo hiểm xã hội bắt buộc hoặc đã hoàn thành nghĩa vụ tham gia bảo hiểm xã hội bắt buộc.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "3.  Bảo hiểm xã hội tỉnh\n\nKiểm tra, cung cấp thông tin về tình hình chấp hành nghĩa vụ bảo hiểm xã hội của doanh nghiệp trong 12 tháng gần nhất và quá trình đóng bảo hiểm xã hội của doanh nhân tính đến thời điểm cho phép sử dụng thẻ ABTC; thời gian đóng bảo hiểm xã hội của doanh nhân với chức vụ đề ngh ị cấp thẻ tối thiểu là 06 tháng; Đôn đốc, kiểm tra các trường hợp: doanh nhân không thuộc đối tượng phải tham gia bảo hiểm xã hội bắt buộc; không còn trong độ tuổi tham gia bảo hiểm xã hội bắt buộc hoặc đã hoàn thành nghĩa vụ tham gia bảo hiểm xã hội bắt buộc.",
+                  "span": [
+                    6394,
+                    6956
+                  ],
+                  "candidate_spans": [
+                    [
+                      6394,
+                      6956
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/3"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:11.693974+00:00",
+            "payload_sha256": "463c1e5c0dc7453df8ed48653cfb87ce1d978c9a30b059aa079f817c4c71a747"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-07",
+      "question": "Hồ sơ APEC ở Đồng Tháp cần xác minh việc chấp hành thuế và hải quan của doanh nghiệp. Hai cơ quan nào cung cấp và khoảng thời gian xem xét là bao lâu?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-07-4-4",
+          "document_key": "44",
+          "locator": "4/4",
+          "gold_passage": "4. Thuế tỉnh Đồng Tháp\n\nC ung cấp, xác minh thông tin về tình hình chấp hành pháp luật thuế của doanh nghiệp (tình trạng nợ thuế, chậm nộp, cưỡng chế, xử lý vi phạm nếu có); nghĩa vụ thuế đã đóng vào Ngân sách nhà nước trong 12 tháng tính đến thời điểm đề nghị cho phép sử dụng thẻ ABTC để Sở Công Thương tổng hợp.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "4. Thuế tỉnh Đồng Tháp\n\nC ung cấp, xác minh thông tin về tình hình chấp hành pháp luật thuế của doanh nghiệp (tình trạng nợ thuế, chậm nộp, cưỡng chế, xử lý vi phạm nếu có); nghĩa vụ thuế đã đóng vào Ngân sách nhà nước trong 12 tháng tính đến thời điểm đề nghị cho phép sử dụng thẻ ABTC để Sở Công Thương tổng hợp.",
+                  "span": [
+                    6957,
+                    7270
+                  ],
+                  "candidate_spans": [
+                    [
+                      6957,
+                      7270
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/4"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:12.088247+00:00",
+            "payload_sha256": "448760e0b06a648f2489da29c3548d324875dfab760b4485b3a67d8c2c7ecc77"
+          }
+        },
+        {
+          "group_id": "TL-44-07-4-5",
+          "document_key": "44",
+          "locator": "4/5",
+          "gold_passage": "5. Chi cục Hải quan khu vực XX\n\nRà soát, cung cấp thông tin việc chấp hành pháp luật về hải quan của doanh nghiệp trong 12 tháng gần nhất tính đến thời điểm đề nghị cho phép sử dụng thẻ ABTC.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "5. Chi cục Hải quan khu vực XX\n\nRà soát, cung cấp thông tin việc chấp hành pháp luật về hải quan của doanh nghiệp trong 12 tháng gần nhất tính đến thời điểm đề nghị cho phép sử dụng thẻ ABTC.",
+                  "span": [
+                    7271,
+                    7461
+                  ],
+                  "candidate_spans": [
+                    [
+                      7271,
+                      7461
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/5"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:12.088247+00:00",
+            "payload_sha256": "865af6ac2e7487d9dd10077312026adb5f717c454b60b04f9081ed11c0142bd4"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-08",
+      "question": "Văn phòng UBND tỉnh Đồng Tháp nhận đủ hồ sơ APEC do Sở Công Thương trình thì có bao nhiêu ngày làm việc để tham mưu, và nếu từ chối phải làm gì?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-08-4-6",
+          "document_key": "44",
+          "locator": "4/6",
+          "gold_passage": "6. Văn phòng Ủy ban nhân dân t ỉnh\n\nTiếp nhận hồ sơ đề nghị ban hành văn bản đồng ý cho phép doanh nhân được sử dụng thẻ ABTC do Sở Công Thương trình; kiểm tra hồ sơ, tham mưu trình Chủ tịch Ủy ban nhân dân tỉnh xem xét, ban hành văn bản đồng ý trong thời hạn 02 ngày làm việc kể từ ngày nhận hồ sơ đầy đủ; trường hợp từ chối, thông báo bằng văn bản và nêu rõ lý do.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "6. Văn phòng Ủy ban nhân dân t ỉnh\n\nTiếp nhận hồ sơ đề nghị ban hành văn bản đồng ý cho phép doanh nhân được sử dụng thẻ ABTC do Sở Công Thương trình; kiểm tra hồ sơ, tham mưu trình Chủ tịch Ủy ban nhân dân tỉnh xem xét, ban hành văn bản đồng ý trong thời hạn 02 ngày làm việc kể từ ngày nhận hồ sơ đầy đủ; trường hợp từ chối, thông báo bằng văn bản và nêu rõ lý do.",
+                  "span": [
+                    7462,
+                    7827
+                  ],
+                  "candidate_spans": [
+                    [
+                      7462,
+                      7827
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/6"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:12.513682+00:00",
+            "payload_sha256": "c099acbb900ebbe4fe975b994add0206d2fec7c14f0eb1a522915e5442099014"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-09",
+      "question": "Cơ quan được hỏi ý kiến về hồ sơ ABTC ở Đồng Tháp phải trả lời trong bao lâu và được gia hạn tối đa bao nhiêu ngày nếu cần xác minh nhiều nơi?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-09-5",
+          "document_key": "44",
+          "locator": "5",
+          "gold_passage": "Thờihạn trả lờiphối hợp của các cơ quan, đơn vị có liên quan\n\nCác cơ quan, đơn vị trong thời hạn 1 5 ngày làm việc kể từ ngày nhận được văn bản đề nghị của Sở Công Thương phải có văn bản trả lời về kết quả xác minh những thông tin liên quan đến doanh nghiệp và doanh nhân theo quy định để Sở Công Thương tổng hợp, trình Chủ tịch Ủy ban nhân dân tỉnh. Trong trường hợp phát sinh phải xác minh nhiều nơi thì các cơ quan, đơn vị có văn bản trao đổi với Sở Công Thương để gia hạn thời gian trả lời kết quả xác minh, thời gian gia hạn không quá 10 ngày làm việc.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "Thờihạn trả lờiphối hợp của các cơ quan, đơn vị có liên quan\n\nCác cơ quan, đơn vị trong thời hạn 1 5 ngày làm việc kể từ ngày nhận được văn bản đề nghị của Sở Công Thương phải có văn bản trả lời về kết quả xác minh những thông tin liên quan đến doanh nghiệp và doanh nhân theo quy định để Sở Công Thương tổng hợp, trình Chủ tịch Ủy ban nhân dân tỉnh. Trong trường hợp phát sinh phải xác minh nhiều nơi thì các cơ quan, đơn vị có văn bản trao đổi với Sở Công Thương để gia hạn thời gian trả lời kết quả xác minh, thời gian gia hạn không quá 10 ngày làm việc.",
+                  "span": [
+                    7835,
+                    8391
+                  ],
+                  "candidate_spans": [
+                    [
+                      7835,
+                      8391
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "5"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:12.885712+00:00",
+            "payload_sha256": "88e93764d62b41c32b779b7ffeb2a1b40bc65841d8a67dce94380768208bb2e0"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-44-10",
+      "question": "Cơ quan phối hợp phát hiện doanh nghiệp khai không chính xác khi xin thẻ ABTC tại Đồng Tháp thì gửi thông tin đến đâu để xử lý?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-44-10-6-2",
+          "document_key": "44",
+          "locator": "6/2",
+          "gold_passage": "2. Trường hợp các cơ quan có thẩm quyền quy định tại Điều 4 của Quy chế này phát hiện hoặc nhận được thông tin việc kê khai không chính xác cũng như việc không chấp hành tốt pháp luật về doanh nghiệp và các quy định liên quan đến việc sử dụng thẻ ABTC của doanh nhân, doanh nghiệp thì có văn bản gửi về Sở Công Thương để báo cáo Ủy ban nhân dân tỉnh xem xét, xử lý theo quy định.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-44",
+                  "source": {
+                    "source_key": "pilot-44",
+                    "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+                    "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+                  },
+                  "text": "2. Trường hợp các cơ quan có thẩm quyền quy định tại Điều 4 của Quy chế này phát hiện hoặc nhận được thông tin việc kê khai không chính xác cũng như việc không chấp hành tốt pháp luật về doanh nghiệp và các quy định liên quan đến việc sử dụng thẻ ABTC của doanh nhân, doanh nghiệp thì có văn bản gửi về Sở Công Thương để báo cáo Ủy ban nhân dân tỉnh xem xét, xử lý theo quy định.",
+                  "span": [
+                    8731,
+                    9110
+                  ],
+                  "candidate_spans": [
+                    [
+                      8731,
+                      9110
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "6/2"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:13.319259+00:00",
+            "payload_sha256": "1d294ca7d7001005248d47aa4997ac89e3ec9efb81321f773cfce87dc57a9bf5"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-01",
+      "question": "Người được cử làm Hội thẩm quân nhân phải còn ít nhất bao nhiêu năm công tác trong Quân đội?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-01-4-1-b",
+          "document_key": "9",
+          "locator": "4/1/b",
+          "gold_passage": "b) Là quân nhân, công chức, công nhân, viên chức quốc phòng đang phục vụ trong Quân đội và còn thời gian công tác từ đủ 05 năm trở lên;",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "b) Là quân nhân, công chức, công nhân, viên chức quốc phòng đang phục vụ trong Quân đội và còn thời gian công tác từ đủ 05 năm trở lên;",
+                  "span": [
+                    2632,
+                    2767
+                  ],
+                  "candidate_spans": [
+                    [
+                      2632,
+                      2767
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/1/b"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:13.707210+00:00",
+            "payload_sha256": "da2631d22231267f31804243d7d8804ddc35766868093b267d8ccfcd233cb7c4"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-02",
+      "question": "Ngưỡng quân hàm hoặc mức lương để được cử làm Hội thẩm quân nhân ở tòa khu vực và tòa cấp quân khu khác nhau thế nào?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-02-4-2",
+          "document_key": "9",
+          "locator": "4/2",
+          "gold_passage": "2. Những người có đủ tiêu chuẩn quy định tại khoản 1 Điều này, có quân hàm từ Thượng úy hoặc có mức lương tương đương trở lên thì có thể được cử làm Hội thẩm quân nhân Tòa án quân sự khu vực; có quân hàm từ Đại úy hoặc c ó mức lương tương đương trở lên thì có thể được cử làm Hội thẩm quân nhân Tòa án quân sự quân khu và tương đương (sau đây gọi là Tòa án quân sự cấp quân khu).",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "2. Những người có đủ tiêu chuẩn quy định tại khoản 1 Điều này, có quân hàm từ Thượng úy hoặc có mức lương tương đương trở lên thì có thể được cử làm Hội thẩm quân nhân Tòa án quân sự khu vực; có quân hàm từ Đại úy hoặc c ó mức lương tương đương trở lên thì có thể được cử làm Hội thẩm quân nhân Tòa án quân sự quân khu và tương đương (sau đây gọi là Tòa án quân sự cấp quân khu).",
+                  "span": [
+                    3641,
+                    4020
+                  ],
+                  "candidate_spans": [
+                    [
+                      3641,
+                      4020
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "4/2"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:14.150502+00:00",
+            "payload_sha256": "f2694dab2b5fab98840e6a34188d5177f15de5e19cf8543b17f7a683fc219240"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-03",
+      "question": "Trong thời gian được Chánh án phân công làm nhiệm vụ Hội thẩm quân nhân, có thể yêu cầu đơn vị không giao việc khác không và có ngoại lệ không?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-03-5-3",
+          "document_key": "9",
+          "locator": "5/3",
+          "gold_passage": "3. Trong thời gian làm nhiệm vụ theo sự phân công của Chánh án Tòa án quân sự, Hội thẩm q uân nhân có quyền yêu cầu cơ quan, đơn vị nơi đang công tác không điều động, phân công nhiệm vụ khác, trừ trường hợp đặc biệt.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "3. Trong thời gian làm nhiệm vụ theo sự phân công của Chánh án Tòa án quân sự, Hội thẩm q uân nhân có quyền yêu cầu cơ quan, đơn vị nơi đang công tác không điều động, phân công nhiệm vụ khác, trừ trường hợp đặc biệt.",
+                  "span": [
+                    4541,
+                    4757
+                  ],
+                  "candidate_spans": [
+                    [
+                      4541,
+                      4757
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "5/3"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:14.570023+00:00",
+            "payload_sha256": "9f84fb7e040943508152f20cec290f69726a6faae80eec1f35950b16822bd972"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-04",
+      "question": "Hội thẩm quân nhân muốn sao chép hồ sơ vụ án thì phải được ai đồng ý và phải ghi nhận việc sao chép thế nào?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-04-6-3",
+          "document_key": "9",
+          "locator": "6/3",
+          "gold_passage": "3. Khi được giao nghiên cứu hồ sơ vụ án, tuyệt đối không được để xảy ra hư hỏng, mất mát; việc sao chép tài liệu trong hồ sơ phải được sự đồng ý của Chánh án Tòa án quân sự hoặc Thẩm phán chủ tọa phiên tòa và phải ghi vào sổ công tác theo đúng quy định bảo mật.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "3. Khi được giao nghiên cứu hồ sơ vụ án, tuyệt đối không được để xảy ra hư hỏng, mất mát; việc sao chép tài liệu trong hồ sơ phải được sự đồng ý của Chánh án Tòa án quân sự hoặc Thẩm phán chủ tọa phiên tòa và phải ghi vào sổ công tác theo đúng quy định bảo mật.",
+                  "span": [
+                    5327,
+                    5588
+                  ],
+                  "candidate_spans": [
+                    [
+                      5327,
+                      5588
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "6/3"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:14.991892+00:00",
+            "payload_sha256": "4074c6eb28193737d0f3f570e727b404e9af96deb5fddd2d0b6941bd95a441ce"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-05",
+      "question": "Nhiệm kỳ cử Hội thẩm quân nhân kéo dài bao lâu, và việc chuẩn bị nhân sự ở tòa cấp quân khu bắt đầu trước khi kết thúc nhiệm kỳ bao lâu?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-05-8-1",
+          "document_key": "9",
+          "locator": "8/1",
+          "gold_passage": "1. Việc cử Hội thẩm quân nhân Tòa án quân sự cấp quân khu, Hội thẩm quân nhân Tòa án quân sự khu vực tiến hành thống nhất theo nhiệm kỳ 05 năm. Trường hợp cần cử bổ sung Hội thẩm quân nhân thì thủ tục, hồ sơ thực hiệ n theo quy định tại Điều này và Điều 9 Thông tư này.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "1. Việc cử Hội thẩm quân nhân Tòa án quân sự cấp quân khu, Hội thẩm quân nhân Tòa án quân sự khu vực tiến hành thống nhất theo nhiệm kỳ 05 năm. Trường hợp cần cử bổ sung Hội thẩm quân nhân thì thủ tục, hồ sơ thực hiệ n theo quy định tại Điều này và Điều 9 Thông tư này.",
+                  "span": [
+                    7232,
+                    7501
+                  ],
+                  "candidate_spans": [
+                    [
+                      7232,
+                      7501
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "8/1"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:15.426419+00:00",
+            "payload_sha256": "61587ded32b2aa5da021e303261e418b90a418c1e14481023b47fbf4f65bf395"
+          }
+        },
+        {
+          "group_id": "TL-9-05-8-2-a",
+          "document_key": "9",
+          "locator": "8/2/a",
+          "gold_passage": "a) Sáu tháng trước khi kết thúc nhiệm kỳ Hội thẩm quân nhân, Chánh án Tòa án quân sự cấp quân khu căn cứ số lượ ng Hội thẩm quân nhân được cử, xác định cơ cấu cụ thể, trao đổi thống nhất với lãnh đạo, chỉ huy các cơ quan, đơn vị trên địa bàn lựa chọn và giới thiệu nhân sự để lấy phiếu tín nhiệm;",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "a) Sáu tháng trước khi kết thúc nhiệm kỳ Hội thẩm quân nhân, Chánh án Tòa án quân sự cấp quân khu căn cứ số lượ ng Hội thẩm quân nhân được cử, xác định cơ cấu cụ thể, trao đổi thống nhất với lãnh đạo, chỉ huy các cơ quan, đơn vị trên địa bàn lựa chọn và giới thiệu nhân sự để lấy phiếu tín nhiệm;",
+                  "span": [
+                    7594,
+                    7890
+                  ],
+                  "candidate_spans": [
+                    [
+                      7594,
+                      7890
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "8/2/a"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:15.426419+00:00",
+            "payload_sha256": "d2e3f7128e93689deb464fa942384487bba04a6634b4f33b61e3e97ece31d648"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-06",
+      "question": "Nhân sự được giới thiệu làm Hội thẩm quân nhân cấp quân khu phải đạt tỷ lệ phiếu tín nhiệm nào, và nếu không đạt thì xử lý ra sao?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-06-8-2-b",
+          "document_key": "9",
+          "locator": "8/2/b",
+          "gold_passage": "b) Các cơ quan, đơn vị tổ chức hội nghị lấy phiếu tín nhiệm đối với nhâ n sự được giới thiệu bằng hình thức bỏ phiếu kín với thành phần tham gia bỏ phiếu như sau:\n\nToàn thể quân nhân, công chức, công nhân, viên chức quốc phòng ở cấp đại đội và tương đương trong trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở đơn vị cấp cơ sở;\n\nSĩ quan, quân nhân chuyên nghiệp, công chức, công nhân, viên chức quốc phòng ở cấp tiểu đoàn và tương đương trong trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở đơn vị cấp tiểu đoàn và tương đương; ở cơ quan sư đoàn, l ữ đoàn, trung đoàn và tương đương trong trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở cơ quan sư đoàn, lữ đoàn, trung đoàn và tương đương; ở cơ quan cấp cục trong trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở cơ qu an tổng cục, quân khu, quân chủng, quân đoàn và cấp tương đương;\n\nSĩ quan, quân nhân chuyên nghiệp, công chức, công nhân, viên chức quốc phòng ở đội sản xuất, phân xưởng... đối với trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở các nhà m áy, xí nghiệp, doanh nghiệp quân đội;\n\nNgười được giới thiệu để cử làm Hội thẩm quân nhân Tòa án quân sự phải đạt trên 50% số phiếu tín nhiệm so với tổng số người có mặt tham gia bỏ phiếu thì mới lập danh sách đề nghị. Nếu không đạt trên 50% số phiếu tín nh iệm thì chỉ huy cơ quan, đơn vị đề xuất, thống nhất với Chánh án Tòa án quân sự lựa chọn nhân sự mới và thực hiện lấy phiếu tín nhiệm;",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "b) Các cơ quan, đơn vị tổ chức hội nghị lấy phiếu tín nhiệm đối với nhâ n sự được giới thiệu bằng hình thức bỏ phiếu kín với thành phần tham gia bỏ phiếu như sau:\n\nToàn thể quân nhân, công chức, công nhân, viên chức quốc phòng ở cấp đại đội và tương đương trong trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở đơn vị cấp cơ sở;\n\nSĩ quan, quân nhân chuyên nghiệp, công chức, công nhân, viên chức quốc phòng ở cấp tiểu đoàn và tương đương trong trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở đơn vị cấp tiểu đoàn và tương đương; ở cơ quan sư đoàn, l ữ đoàn, trung đoàn và tương đương trong trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở cơ quan sư đoàn, lữ đoàn, trung đoàn và tương đương; ở cơ quan cấp cục trong trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở cơ qu an tổng cục, quân khu, quân chủng, quân đoàn và cấp tương đương;\n\nSĩ quan, quân nhân chuyên nghiệp, công chức, công nhân, viên chức quốc phòng ở đội sản xuất, phân xưởng... đối với trường hợp người được giới thiệu làm Hội thẩm quân nhân công tác ở các nhà m áy, xí nghiệp, doanh nghiệp quân đội;\n\nNgười được giới thiệu để cử làm Hội thẩm quân nhân Tòa án quân sự phải đạt trên 50% số phiếu tín nhiệm so với tổng số người có mặt tham gia bỏ phiếu thì mới lập danh sách đề nghị. Nếu không đạt trên 50% số phiếu tín nh iệm thì chỉ huy cơ quan, đơn vị đề xuất, thống nhất với Chánh án Tòa án quân sự lựa chọn nhân sự mới và thực hiện lấy phiếu tín nhiệm;",
+                  "span": [
+                    7891,
+                    9381
+                  ],
+                  "candidate_spans": [
+                    [
+                      7891,
+                      9381
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "8/2/b"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:15.845773+00:00",
+            "payload_sha256": "c400bd6e6456f6c5da8a86c7e82753e61c3cbba040cd233ada84d746b3efa6e1"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-07",
+      "question": "Ảnh dùng làm giấy chứng minh trong hồ sơ cử Hội thẩm quân nhân cấp quân khu phải đáp ứng những yêu cầu nào?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-07-9-1-đ",
+          "document_key": "9",
+          "locator": "9/1/đ",
+          "gold_passage": "đ) 02 (hai) ảnh để làm giấy chứng minh Hội thẩm quân nhân có kích cỡ 02 cm x 03 cm, phông nền trắng, mặc quân phục theo mùa, không đeo kính, không độ i mũ, ảnh chụp trong 06 tháng gần nhất, ghi rõ họ tên, ngày tháng năm sinh ở mặt sau của ảnh.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "đ) 02 (hai) ảnh để làm giấy chứng minh Hội thẩm quân nhân có kích cỡ 02 cm x 03 cm, phông nền trắng, mặc quân phục theo mùa, không đeo kính, không độ i mũ, ảnh chụp trong 06 tháng gần nhất, ghi rõ họ tên, ngày tháng năm sinh ở mặt sau của ảnh.",
+                  "span": [
+                    13711,
+                    13954
+                  ],
+                  "candidate_spans": [
+                    [
+                      13711,
+                      13954
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "9/1/đ"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:16.291289+00:00",
+            "payload_sha256": "b7fc6989dce09a4c9dc08c0548b4e18e8edad5d018262fe3b32ad95e79a24182"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-08",
+      "question": "Hồ sơ cử Hội thẩm quân nhân tòa khu vực phải có những tài liệu nào được dẫn chiếu từ hồ sơ cấp quân khu và tờ trình riêng nào?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-08-9-2-a",
+          "document_key": "9",
+          "locator": "9/2/a",
+          "gold_passage": "a) Các văn bản quy định tại các điểm a, b, c và đ khoản 1 Điều này;",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "a) Các văn bản quy định tại các điểm a, b, c và đ khoản 1 Điều này;",
+                  "span": [
+                    14023,
+                    14090
+                  ],
+                  "candidate_spans": [
+                    [
+                      14023,
+                      14090
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "9/2/a"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:16.740274+00:00",
+            "payload_sha256": "ae84d41463dadbc46bf7a457b457515fa5f9c47a2feed2e5aac4afd26aeab7b8"
+          }
+        },
+        {
+          "group_id": "TL-9-08-9-1-a",
+          "document_key": "9",
+          "locator": "9/1/a",
+          "gold_passage": "a) Bản tóm tắt lý lịch có dán ảnh và nhận xét của chỉ huy đơn vị quản lý;",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "a) Bản tóm tắt lý lịch có dán ảnh và nhận xét của chỉ huy đơn vị quản lý;",
+                  "span": [
+                    13323,
+                    13396
+                  ],
+                  "candidate_spans": [
+                    [
+                      13323,
+                      13396
+                    ],
+                    [
+                      20127,
+                      20200
+                    ]
+                  ],
+                  "alignment_status": "HUMAN_VERIFIED",
+                  "locator": "9/1/a",
+                  "alignment_review": {
+                    "reviewer": "Nguoi-duyet-dataset",
+                    "rationale": "Dung diem a khoan 1 Dieu 9; khong lay doan lap tai ho so Truong doan",
+                    "reviewed_at": "2026-11-16T10:01:44.228952+00:00"
+                  }
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:16.740274+00:00",
+            "payload_sha256": "6e8fadf6819c47269af182a70576b9c982220cacaf15a67bc3a33386923ae90c"
+          }
+        },
+        {
+          "group_id": "TL-9-08-9-1-b",
+          "document_key": "9",
+          "locator": "9/1/b",
+          "gold_passage": "b) Biên bản kiểm phiếu tín nhiệm tại cơ quan, đơn vị công tác của người được giới thiệu;",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "b) Biên bản kiểm phiếu tín nhiệm tại cơ quan, đơn vị công tác của người được giới thiệu;",
+                  "span": [
+                    13397,
+                    13485
+                  ],
+                  "candidate_spans": [
+                    [
+                      13397,
+                      13485
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "9/1/b"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:16.740274+00:00",
+            "payload_sha256": "0bbbaebbcfd3cd43540d51795b3600dbe3aeac87ccab39922c78e740806b3667"
+          }
+        },
+        {
+          "group_id": "TL-9-08-9-1-c",
+          "document_key": "9",
+          "locator": "9/1/c",
+          "gold_passage": "c) Văn bản đề nghị của cơ quan chính trị giới thiệu người đề cử làm Hội thẩm quân nhân;",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "c) Văn bản đề nghị của cơ quan chính trị giới thiệu người đề cử làm Hội thẩm quân nhân;",
+                  "span": [
+                    13486,
+                    13573
+                  ],
+                  "candidate_spans": [
+                    [
+                      13486,
+                      13573
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "9/1/c"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:16.740274+00:00",
+            "payload_sha256": "700a01f05cdb12f567beafcc8281c620cf33608a4a96920be0d8deea18ef789f"
+          }
+        },
+        {
+          "group_id": "TL-9-08-9-1-đ",
+          "document_key": "9",
+          "locator": "9/1/đ",
+          "gold_passage": "đ) 02 (hai) ảnh để làm giấy chứng minh Hội thẩm quân nhân có kích cỡ 02 cm x 03 cm, phông nền trắng, mặc quân phục theo mùa, không đeo kính, không độ i mũ, ảnh chụp trong 06 tháng gần nhất, ghi rõ họ tên, ngày tháng năm sinh ở mặt sau của ảnh.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "đ) 02 (hai) ảnh để làm giấy chứng minh Hội thẩm quân nhân có kích cỡ 02 cm x 03 cm, phông nền trắng, mặc quân phục theo mùa, không đeo kính, không độ i mũ, ảnh chụp trong 06 tháng gần nhất, ghi rõ họ tên, ngày tháng năm sinh ở mặt sau của ảnh.",
+                  "span": [
+                    13711,
+                    13954
+                  ],
+                  "candidate_spans": [
+                    [
+                      13711,
+                      13954
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "9/1/đ"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:16.740274+00:00",
+            "payload_sha256": "db3c077e8ddbdeeb03e17fb71f2327c779e1515226cbf62859ca499e077659a9"
+          }
+        },
+        {
+          "group_id": "TL-9-08-9-2-b",
+          "document_key": "9",
+          "locator": "9/2/b",
+          "gold_passage": "b) Tờ trình của Chủ nhiệm Chính trị tổng cục, quân khu, quân chủng, quân đoàn hoặc cấp tương đương đề nghị Chính ủy tổng cục, quân khu, quân chủng, quân đoàn hoặc cấp tương đương quyết định cử Hội thẩm quân nhân Tòa án quân sự khu vực.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "b) Tờ trình của Chủ nhiệm Chính trị tổng cục, quân khu, quân chủng, quân đoàn hoặc cấp tương đương đề nghị Chính ủy tổng cục, quân khu, quân chủng, quân đoàn hoặc cấp tương đương quyết định cử Hội thẩm quân nhân Tòa án quân sự khu vực.",
+                  "span": [
+                    14091,
+                    14326
+                  ],
+                  "candidate_spans": [
+                    [
+                      14091,
+                      14326
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "9/2/b"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:16.744444+00:00",
+            "payload_sha256": "b389f3de58f9011f9bfc832026652c50717b9f4d378528b17227d75de8029aa9"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-09",
+      "question": "Khi Hội thẩm quân nhân chuyển đơn vị ra ngoài địa bàn xét xử, lãnh đạo đơn vị phải thông báo cho ai và bằng hình thức nào?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-09-18-2",
+          "document_key": "9",
+          "locator": "18/2",
+          "gold_passage": "2. Khi cơ quan, đơn vị nơi Hội thẩm quân nhân công tác giải thể, sáp nhập, chuyển vị trí đóng quân của đơn vị ra khỏi địa bàn xét xử hay Hội thẩm quân nhân chuyển công tác đến đơn vị khác ngoài địa bàn xét xử hoặc không đủ điều kiện tiếp tục làm Hội thẩm quân nhân thì lãnh đạo, chỉ huy cơ quan, đơn vị phải thông báo ngay bằng văn bản cho Tòa án quân sự nơi quản lý Hội thẩm quân nhân đó biết.",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "2. Khi cơ quan, đơn vị nơi Hội thẩm quân nhân công tác giải thể, sáp nhập, chuyển vị trí đóng quân của đơn vị ra khỏi địa bàn xét xử hay Hội thẩm quân nhân chuyển công tác đến đơn vị khác ngoài địa bàn xét xử hoặc không đủ điều kiện tiếp tục làm Hội thẩm quân nhân thì lãnh đạo, chỉ huy cơ quan, đơn vị phải thông báo ngay bằng văn bản cho Tòa án quân sự nơi quản lý Hội thẩm quân nhân đó biết.",
+                  "span": [
+                    27966,
+                    28360
+                  ],
+                  "candidate_spans": [
+                    [
+                      27966,
+                      28360
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "18/2"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:17.157609+00:00",
+            "payload_sha256": "544128e83a9b3c6124aad5e32d82d612304f663bb1d51cc2fafb0d3e2de1e37f"
+          }
+        }
+      ]
+    },
+    {
+      "question_id": "TL-9-10",
+      "question": "Hội thẩm quân nhân từ chối xét xử không có lý do chính đáng thì Chánh án đề nghị cơ quan nào xem xét xử lý?",
+      "as_of_date": "2026-12-18",
+      "split": "pilot_dev",
+      "required_evidence_groups": [
+        {
+          "group_id": "TL-9-10-20-2",
+          "document_key": "9",
+          "locator": "20/2",
+          "gold_passage": "2. Trường hợp Hội thẩm quân nhân từ ch ối tham gia xét xử mà không có lý do chính đáng thì Chánh án Tòa án quân sự nơi quản lý Hội thẩm quân nhân đề nghị cơ quan, đơn vị nơi Hội thẩm quân nhân công tác xem xét, xử lý kỷ luật theo quy định.\n\nChương VII\n\nTỔ CHỨC THỰC HIỆN",
+          "alternatives": [
+            {
+              "alternative_id": "pilot-original",
+              "segments": [
+                {
+                  "source_key": "pilot-9",
+                  "source": {
+                    "source_key": "pilot-9",
+                    "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+                    "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+                  },
+                  "text": "2. Trường hợp Hội thẩm quân nhân từ ch ối tham gia xét xử mà không có lý do chính đáng thì Chánh án Tòa án quân sự nơi quản lý Hội thẩm quân nhân đề nghị cơ quan, đơn vị nơi Hội thẩm quân nhân công tác xem xét, xử lý kỷ luật theo quy định.\n\nChương VII\n\nTỔ CHỨC THỰC HIỆN",
+                  "span": [
+                    29713,
+                    29981
+                  ],
+                  "candidate_spans": [
+                    [
+                      29713,
+                      29981
+                    ]
+                  ],
+                  "alignment_status": "EXACT_UNIQUE",
+                  "locator": "20/2"
+                }
+              ]
+            }
+          ],
+          "review": {
+            "status": "approved",
+            "reviewer": "Nguoi-duyet-dataset",
+            "rationale": "Nguoi dung xac nhan da duyet cau hoi va can cu; chap nhan source-span da doi chieu.",
+            "reviewed_at": "2026-11-16T10:02:17.581988+00:00",
+            "payload_sha256": "fbbb4fb4c94870769d888bd53f5fd3f7c3d04808a4f06b73e6189acc836201e8"
+          }
+        }
+      ]
+    }
+  ]
+}

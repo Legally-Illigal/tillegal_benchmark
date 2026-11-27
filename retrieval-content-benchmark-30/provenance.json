@@ -1,0 +1,34 @@
+{
+  "branch": "feature/retrieval-bm25-dense-hybrid",
+  "commit": "9a990378dd53ee7affe023eb5a24e2984b3f2bc4",
+  "ref_source": "local origin remote-tracking ref; not fetched from network",
+  "original_checkout": "main",
+  "original_commit": "7ff0a90bd6c5ced477d2eb9218af62729c6d6338",
+  "original_git_status": "clean",
+  "pilot_files": {
+    "build.py": "87fe8b8049a9b851420f9bc378936496cb1ab28ee2ebc3975645ed373d8d19dc",
+    "evaluate.py": "cc447b5ad9ab05afbb3fa229550d2a8e48e8f147a3ae3d612f2f189ab23e6539",
+    "gold.jsonl": "23dc3258009846344627b7ebdf970db10881c89e197cc8348dc3509396ac0ee5",
+    "manifest.json": "f069f5ba6b9deba0b8147f430bceccc7776a852882fed617f5361bea4fd38702",
+    "PILOT_30.md": "4a5126e40dd66a51995bc3845b5a23a04c65f6a5e9551aae849a56009834d884",
+    "questions.jsonl": "f02ac2eca274932692cfce4ce47565fee14c5e3f98dd1196a8ef8dae4d262296",
+    "README.md": "20d908c82a8b560efafa677a8fa4743a86faae910aa48169fc0a8c0a36fc0d38",
+    "TilLegal_Bao_cao_Pilot_Retrieval_30.pdf": "3d10da318c15e7c121051e981c110cfa23e6e8de9089b279a0bc9aa4d4fc4d6a",
+    "sources\\17.md": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+    "sources\\44.md": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+    "sources\\9.md": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00"
+  },
+  "project_archive_sha256": "9eba4816aedf954d0c48d7b630368ed1dba097533d6ab80a6df80778d99c47b2",
+  "uv_lock_sha256": "0e4e72cb2a56fe61d89d98a8e7f970801763f3723b2a7c7d2f135e56c6ff0a6b",
+  "content_benchmark": {
+    "created_on": "2026-11-16 Asia/Saigon",
+    "schema": "content-span-v1",
+    "normalization_version": "vn-source-nfc-markdown-v1",
+    "legacy_reuse": "legacy_support.py byte-identical copy of prior bench.py; uses client/snapshot/config/audit/validate_run/percentile/redaction only",
+    "legacy_runner_location": "D:\\Trang\\TilLegal (Legal AI)\\retrieval-benchmark",
+    "original_repo_status_rechecked": "clean; local feature remote-tracking ref still 9a990378dd53ee7affe023eb5a24e2984b3f2bc4; not fetched",
+    "prior_chat_confirmation": "User confirmed full content of TL-17-01 chunk f2b7c118-32b2-47b0-b1df-d8d21f392d4d in old workflow; not auto-transferred as approval of new source-span dataset",
+    "imported_run": "baseline-01 actual prior retrieval; preserved errors; no new live calls",
+    "legacy_support_sha256": "56cea4213fec0c46dc9611a6f5ff2bfbe63b2a540a1a5fac1e6cea3b35a7fa75"
+  }
+}

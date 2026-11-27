@@ -1,0 +1,26 @@
+[
+  {
+    "document_key": "17",
+    "original_path": "D:\\Trang\\TilLegal (Legal AI)\\DATA CRAWL 10.11\\17\\vbpl\\2c94ef50-d982-11f1-9be0-b9342de7fef9\\6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8\\origin.md",
+    "sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+    "database_document_id": null,
+    "legal_status": "not_independently_verified",
+    "scope": "Văn bản crawl"
+  },
+  {
+    "document_key": "44",
+    "original_path": "D:\\Trang\\TilLegal (Legal AI)\\DATA CRAWL 10.11\\44\\vbpl\\a90593e0-d460-11f1-b999-a92724ca59c2\\9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b\\origin.md",
+    "sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+    "database_document_id": null,
+    "legal_status": "not_independently_verified",
+    "scope": "Quy chế kèm theo"
+  },
+  {
+    "document_key": "9",
+    "original_path": "D:\\Trang\\TilLegal (Legal AI)\\DATA CRAWL 10.11\\9\\vbpl\\17f691e0-dce6-11f1-9a6d-6f9e82493903\\0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00\\origin.md",
+    "sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+    "database_document_id": null,
+    "legal_status": "not_independently_verified",
+    "scope": "Văn bản crawl"
+  }
+]
