@@ -2,7 +2,7 @@
 
 ## Kết quả đã chạy
 
-Lượt mới nhất: `results/reranking-20261123-161539/` (23/11/2026).
+Chỉ lưu lượt chạy cuối: `results/reranking-20261123-161539/` (23/11/2026). Các báo cáo lượt cũ đã được gỡ khỏi nhánh hiện tại.
 Mở `report.official.md` để xem bảng; `report.official.json` để xem từng câu.
 Bốn file JSONL lưu response gốc, nội dung, thứ hạng, điểm và latency.
 `manifest.json` ghi cấu hình, commit, model và warmup. `artifact-hashes.json` ghi hash file.
