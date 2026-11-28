@@ -1,0 +1,53 @@
+{
+  "snapshot_sha256": "1118d36a2e3eeca17056058acbe49862f6464aa2939d717a92122dd93643bdb2",
+  "normalization_version": "vn-source-nfc-markdown-v1",
+  "source_bindings": [
+    {
+      "status": "VERIFIED",
+      "source_key": "pilot-17",
+      "method": "PARSED_MARKDOWN_SHA256_EXACT",
+      "source_document_id": "b0b58841-01d1-4753-aeee-567b59bd9ba4",
+      "parser_version": "vbpl-markdown-v1",
+      "raw_file_sha256": "4187cb878d6d06234d9f395f5bc5938a698f38df455ce014646eefbc280a47c3",
+      "parsed_content_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8"
+    },
+    {
+      "status": "VERIFIED",
+      "source_key": "pilot-44",
+      "method": "PARSED_MARKDOWN_SHA256_EXACT",
+      "source_document_id": "c0885c9b-2f6a-44b9-a525-4c4a7024d987",
+      "parser_version": "vbpl-markdown-v1",
+      "raw_file_sha256": "5108b5418ef9b2acac86fe88418b237fb237924faa257f52cdf27a81e88dc5c2",
+      "parsed_content_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b"
+    },
+    {
+      "status": "VERIFIED",
+      "source_key": "pilot-9",
+      "method": "PARSED_MARKDOWN_SHA256_EXACT",
+      "source_document_id": "085cf6d2-bff9-4120-85b9-d2f79c3bb2b1",
+      "parser_version": "vbpl-markdown-v1",
+      "raw_file_sha256": "aa49edeba0469087cb6a3f178f29f9563978ae0c617a02836644ac09ac87bec9",
+      "parsed_content_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00"
+    }
+  ],
+  "source_hash_interpretation": "DB raw_file_ref points to PDF; pilot hash refers to parsed Markdown; all three document_structures.content_sha256 match pilot Markdown bytes. Do not compare unlike representations to conclude a version change.",
+  "unresolved_nonpilot_structures": 35,
+  "pilot_chunk_count": 466,
+  "source_versions": [
+    {
+      "source_key": "pilot-17",
+      "raw_sha256": "6ded6f4d2ca3cde02ba6a41dc575d9a017627c14039784d7a8150ab0c0b4e5f8",
+      "normalized_sha256": "edf3f86c1330411846e82a4346dee70aa45f434ce69ef153cf3031c144296b55"
+    },
+    {
+      "source_key": "pilot-44",
+      "raw_sha256": "9b966bf9d4af105f6600116deac0b92f059fb39b1c73f67200f5a9bbac7a361b",
+      "normalized_sha256": "3c818270173b1f235adfc4fad69139c6ae0f30fa8310172a7f7c5a9a6b0d80e8"
+    },
+    {
+      "source_key": "pilot-9",
+      "raw_sha256": "0cbf89ffa2dbf40f53c524e58b81389a3dd4b16bcdf341ca9951aeebfb3aab00",
+      "normalized_sha256": "acdd89f46e55a56c143edeb8b6fd7cdafdcb82a2594cd68422d004344990f268"
+    }
+  ]
+}
