@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "document_key": "17",
+      "matching_source_ids": [],
+      "diagnosis": "corpus_or_version_unresolved",
+      "sources": []
+    },
+    {
+      "document_key": "44",
+      "matching_source_ids": [],
+      "diagnosis": "corpus_or_version_unresolved",
+      "sources": []
+    },
+    {
+      "document_key": "9",
+      "matching_source_ids": [],
+      "diagnosis": "corpus_or_version_unresolved",
+      "sources": []
+    }
+  ],
+  "same_eligible_index_membership": true,
+  "sparse_only": [],
+  "dense_only": [],
+  "eligible_chunk_count": 3989,
+  "note": "Hash match is a candidate identity check; human source/version/locator review still required."
+}

@@ -1,0 +1,52 @@
+{
+  "bm25.jsonl": {
+    "bytes": 4048320,
+    "sha256": "cff1ef2bc7813aefadb0c47b2855d7eef5beb365f723a3cc1bfd504b1068d933",
+    "included": true
+  },
+  "dense.jsonl": {
+    "bytes": 4051015,
+    "sha256": "f031a558abf52d6b132d198bffa2e29e39f2f7b89bf5027ef08cd52345dcbd7a",
+    "included": true
+  },
+  "hybrid.jsonl": {
+    "bytes": 4201076,
+    "sha256": "fdb7ac1385f747c0d45b69d710d7c9a3fdbd170d5a97097d61fd5413109efdf1",
+    "included": true
+  },
+  "hybrid_reranked.jsonl": {
+    "bytes": 4336135,
+    "sha256": "de29adc4703f442e640d3afb21d4d6be6255512357a922d6a4986ec10d8c5183",
+    "included": true
+  },
+  "manifest.json": {
+    "bytes": 883663,
+    "sha256": "e3c2afe4316b25e2f78e82e547847c6e27e89dbff53dea7f54eb5121643cb10f",
+    "included": true
+  },
+  "corpus-audit.json": {
+    "bytes": 705,
+    "sha256": "befe974880e7e79f701d0c7892e7e3e21fedc0a2acaa1e63b8fa670f294f4e3e",
+    "included": true
+  },
+  "report.official.json": {
+    "bytes": 3471952,
+    "sha256": "c253e0c9c428bdd6f0e2142fd473da2cfaa386823e4f1a9c20a689353cf92808",
+    "included": true
+  },
+  "report.official.md": {
+    "bytes": 5165,
+    "sha256": "81dc79dc3638644d3b14aa393f4c8108185933a2efcf72befc14f3a6056a2f3d",
+    "included": true
+  },
+  "snapshot.before.json": {
+    "bytes": 92595284,
+    "sha256": "55c0c65fcfaa5dd384e6de729da16df944eba0746bf23a9ac4d456a0036933a5",
+    "included": false
+  },
+  "snapshot.after.json": {
+    "bytes": 92595284,
+    "sha256": "08d12d56e12032bbcba2b3c0272809d6d8985baa3cb04bcf504b37e6b67d0a90",
+    "included": false
+  }
+}
