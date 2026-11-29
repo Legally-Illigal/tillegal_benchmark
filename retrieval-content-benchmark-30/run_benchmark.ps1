@@ -1,12 +1,16 @@
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
 $py = if ($env:BENCHMARK_PYTHON) { $env:BENCHMARK_PYTHON } else { 'python' }
-$model = $env:BENCHMARK_E5_MODEL_PATH
-$reranker = $env:BENCHMARK_RERANK_MODEL_PATH
+$model = if ($env:BENCHMARK_E5_MODEL_PATH) { $env:BENCHMARK_E5_MODEL_PATH } else { Join-Path $PSScriptRoot 'models\e5-small' }
+$reranker = if ($env:BENCHMARK_RERANK_MODEL_PATH) { $env:BENCHMARK_RERANK_MODEL_PATH } else { Join-Path $PSScriptRoot 'models\mmarco-mMiniLMv2-L12-H384-v1' }
 if (-not $env:SUPABASE_URL) { $env:SUPABASE_URL = Read-Host 'Supabase project URL (https://PROJECT_REF.supabase.co)' }
-if (-not $model -or -not $reranker) { throw 'Set BENCHMARK_E5_MODEL_PATH and BENCHMARK_RERANK_MODEL_PATH to local checkpoint directories' }
 $pythonCommand = Get-Command $py -ErrorAction SilentlyContinue
 if (-not $pythonCommand -and -not (Test-Path -LiteralPath $py)) { throw "Python not found: $py" }
+if (-not $env:BENCHMARK_E5_MODEL_PATH -and -not $env:BENCHMARK_RERANK_MODEL_PATH -and
+    ((-not (Test-Path -LiteralPath $model)) -or (-not (Test-Path -LiteralPath $reranker)))) {
+    & $py prepare_models.py
+    if ($LASTEXITCODE -ne 0) { throw 'Model download failed' }
+}
 foreach ($path in @($model,$reranker)) {
     if (-not (Test-Path -LiteralPath $path)) { throw "Missing local dependency: $path" }
 }

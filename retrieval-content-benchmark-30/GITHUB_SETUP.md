@@ -6,15 +6,12 @@ Retrieval dependency: Legally-Illigal/tillegal-ai, branch feature/retrieval-bm25
 commit 641cbbc5c89c28513f3359de00a33662e58a11a1. The provenance.json file records the original
 pilot import; it is historical, not the current retrieval revision.
 
-Prepare the dependency inside this directory:
-
-```powershell
-git clone https://github.com/Legally-Illigal/tillegal-ai.git project-reranking
-git -C project-reranking checkout 641cbbc5c89c28513f3359de00a33662e58a11a1
-```
+The pinned retrieval source is bundled in `project-reranking/` at commit
+`641cbbc5c89c28513f3359de00a33662e58a11a1`. Clone this benchmark branch
+and use the bundled code; no second Git checkout is required.
 
 Use a Python environment with that project's dependencies. Edit the local Python and model paths
-in run_benchmark.ps1 for your machine. Models, credentials and database snapshots are not bundled.
+in run_benchmark.ps1 for your machine. Models, credentials and database snapshots are not bundled. With `huggingface_hub` installed, `run_benchmark.ps1` downloads the two pinned public checkpoints on first use; set `BENCHMARK_E5_MODEL_PATH` and `BENCHMARK_RERANK_MODEL_PATH` to use existing copies.
 The script prompts for the Supabase service role key without displaying it.
 
 ```powershell
@@ -30,6 +27,7 @@ Official means the benchmark's validation gates passed for pilot_dev; it is not 
 test or verification of current legal validity. Existing notes describe earlier scorer iterations;
 new run reports are authoritative for measured results. No historical report is bundled as a new run.
 
+Offline tests requiring a historical snapshot skip when that optional snapshot is absent.
 Run offline tests with the prepared environment:
 
 ```powershell

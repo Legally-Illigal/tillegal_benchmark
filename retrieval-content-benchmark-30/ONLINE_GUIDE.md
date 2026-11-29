@@ -22,13 +22,13 @@ TL-44-01: căn cứ hoàn chỉnh từ hạng 7 xuống 15; TL-44-05: nhóm đ�
 
 ## Chuẩn bị trên máy khác
 
-1. Làm theo `GITHUB_SETUP.md` để lấy `project-reranking` ở commit đã ghim.
+1. Clone nhánh benchmark; `project-reranking` ở commit đã ghim đã nằm sẵn trong repo.
 2. Dùng Python 3.12 và cài dependencies theo project retrieval.
-3. Chuẩn bị checkpoint `intfloat/multilingual-e5-small` và
+3. Script tự tải checkpoint lần đầu nếu đã cài `huggingface_hub`; hoặc chuẩn bị checkpoint `intfloat/multilingual-e5-small` và
    `cross-encoder/mmarco-mMiniLMv2-L12-H384-v1`; model không được lưu trên Git.
    Revision E5: `614241f622f53c4eeff9890bdc4f31cfecc418b3`.
    Revision reranker: `1427fd652930e4ba29e8149678df786c240d8825`.
-4. Sửa `$py`, `$model`, `$reranker` trong `run_benchmark.ps1` cho đúng máy.
+4. Đặt `BENCHMARK_PYTHON` nếu lệnh `python` không trỏ tới môi trường đã cài dependencies. Có thể đặt `BENCHMARK_E5_MODEL_PATH` và `BENCHMARK_RERANK_MODEL_PATH` để dùng model đã tải.
 5. Supabase phải có schema/RPC tương thích, sparse index
    `vbpl-bm25-unicode-v1` và dense index `vbpl-multilingual-e5-small-v1` READY.
    Hai index phải có cùng corpus đủ điều kiện. Script không tự ingest hoặc backfill.

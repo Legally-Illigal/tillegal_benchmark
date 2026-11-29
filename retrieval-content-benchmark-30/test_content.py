@@ -5,6 +5,11 @@ from types import SimpleNamespace
 
 import pytest
 
+
+def require_local_baseline():
+    if not (cli.ROOT / "imports/baseline-01/snapshot.before.json").is_file():
+        pytest.skip("Optional historical database snapshot is not distributed")
+
 import content_bench as cli
 import content_core as c
 
@@ -248,6 +253,7 @@ def test_real_pilot_counts_source_hash_and_ambiguous_gold():
 
 
 def test_real_import_reports_unknown_not_fake_zero(tmp_path, monkeypatch):
+    require_local_baseline()
     d = json.loads(json.dumps(cli.dataset()))
     for q in d["questions"]:
         for g in q["required_evidence_groups"]:
@@ -264,6 +270,7 @@ def test_real_import_reports_unknown_not_fake_zero(tmp_path, monkeypatch):
 
 
 def test_real_alignment_matches_tl17_body_and_excludes_breadcrumb():
+    require_local_baseline()
     snap = c.load(cli.ROOT / "imports/baseline-01/snapshot.before.json")
     sources = cli.sources_at()
     bind = c.bind_sources(sources, snap)
@@ -336,6 +343,7 @@ def cli_source_copy(root):
 
 
 def test_official_full_scope_no_match_and_uuid_independence(tmp_path, monkeypatch):
+    require_local_baseline()
     original_root = cli.ROOT
     d = cli.dataset()
     for q in d["questions"]:
@@ -381,6 +389,7 @@ def test_official_full_scope_no_match_and_uuid_independence(tmp_path, monkeypatc
 
 @pytest.mark.parametrize("with_reranking", [False, True])
 def test_live_runner_preloads_once_and_only_questions_enter_search(tmp_path, monkeypatch, with_reranking):
+    require_local_baseline()
     import asyncio
 
     import src.applications.tillegal.retrieval.contracts as contracts
