@@ -84,3 +84,29 @@ nhưng chưa đủ để chạy lại scorer độc lập: cần hai snapshot g�
 Chạy online mới sẽ lấy trạng thái database hiện tại, không đảm bảo trùng corpus lịch sử.
 Hash snapshot trước/sau bằng nhau chỉ xác nhận hai lần export bằng nhau;
 export REST phân trang không phải transaction snapshot nguyên tử.
+## Dùng Supabase của thành viên khác
+
+Script đọc `SUPABASE_URL` từ biến môi trường hoặc hỏi khi chạy. Có thể đặt
+`BENCHMARK_EXPECTED_PROJECT_REF` để chặn nhầm project. Người chạy đặt đường dẫn
+Python/model của **máy họ**:
+
+```powershell
+$env:BENCHMARK_PYTHON = 'python'
+$env:BENCHMARK_E5_MODEL_PATH = 'C:\models\multilingual-e5-small'
+$env:BENCHMARK_RERANK_MODEL_PATH = 'C:\models\mmarco-mMiniLMv2-L12-H384-v1'
+$env:SUPABASE_URL = 'https://PROJECT_REF.supabase.co'
+$env:BENCHMARK_EXPECTED_PROJECT_REF = 'PROJECT_REF'
+.\run_benchmark.ps1
+```
+
+Script hỏi key ẩn nếu chưa có trong process. Đừng chia sẻ service_role key: nó có
+quyền cao và bypass RLS. Mời thành viên vào Dashboard chỉ cấp quyền Dashboard,
+không tự cấp credential API cho script. Muốn chạy cùng project một cách kiểm soát,
+hãy chuẩn bị credential riêng có quyền đọc bảng/index và EXECUTE RPC cần thiết;
+kiểm tra toàn bộ RPC không có side effect trước khi cấp. Cách đơn giản hơn cho
+nhóm là tạo project benchmark riêng chứa corpus/index tương đương.
+
+Project khác phải có cùng nguồn/phiên bản, schema/RPC, index READY, model embedding
+và policy/date tương thích. Scorer từ chối kết quả nếu corpus/filter hoặc source
+binding không đủ điều kiện. URL/key đúng chỉ chứng minh kết nối, không chứng minh
+benchmark tương đương; so hash snapshot và manifest từng lượt.

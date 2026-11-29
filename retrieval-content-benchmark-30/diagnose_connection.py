@@ -20,7 +20,10 @@ def diagnose():
     if not result["url_present"] or not (result["service_key_present"] or result["anon_key_present"]):
         return {**result, "status": "FAILED", "code": "MISSING_PROCESS_ENVIRONMENT",
                 "next_step": "Set SUPABASE_URL and server key in THIS PowerShell window"}
-    result["expected_project"] = urlparse(os.environ["SUPABASE_URL"]).hostname == "womfcryezvntkpdxmird.supabase.co"
+    hostname = urlparse(os.environ["SUPABASE_URL"]).hostname or ""
+    expected_ref = os.environ.get("BENCHMARK_EXPECTED_PROJECT_REF", "").strip()
+    result["valid_supabase_url"] = hostname.endswith(".supabase.co") and bool(hostname.split(".")[0])
+    result["expected_project"] = not expected_ref or hostname == f"{expected_ref}.supabase.co"
     stage = "configuration"
     try:
         with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):

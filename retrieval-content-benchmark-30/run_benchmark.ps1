@@ -1,12 +1,15 @@
 $ErrorActionPreference = 'Stop'
 Set-Location -LiteralPath $PSScriptRoot
-$py = 'D:\Trang\TilLegal (Legal AI)\tillegal-ai\.venv\Scripts\python.exe'
-$model = 'C:\Users\THINKBOOK\.cache\huggingface\hub\models--intfloat--multilingual-e5-small\snapshots\614241f622f53c4eeff9890bdc4f31cfecc418b3'
-$reranker = Join-Path $PSScriptRoot 'models\mmarco-mMiniLMv2-L12-H384-v1'
-foreach ($path in @($py,$model,$reranker)) {
+$py = if ($env:BENCHMARK_PYTHON) { $env:BENCHMARK_PYTHON } else { 'python' }
+$model = $env:BENCHMARK_E5_MODEL_PATH
+$reranker = $env:BENCHMARK_RERANK_MODEL_PATH
+if (-not $env:SUPABASE_URL) { $env:SUPABASE_URL = Read-Host 'Supabase project URL (https://PROJECT_REF.supabase.co)' }
+if (-not $model -or -not $reranker) { throw 'Set BENCHMARK_E5_MODEL_PATH and BENCHMARK_RERANK_MODEL_PATH to local checkpoint directories' }
+$pythonCommand = Get-Command $py -ErrorAction SilentlyContinue
+if (-not $pythonCommand -and -not (Test-Path -LiteralPath $py)) { throw "Python not found: $py" }
+foreach ($path in @($model,$reranker)) {
     if (-not (Test-Path -LiteralPath $path)) { throw "Missing local dependency: $path" }
 }
-if (-not $env:SUPABASE_URL) { $env:SUPABASE_URL = 'https://womfcryezvntkpdxmird.supabase.co' }
 if (-not $env:SUPABASE_SERVICE_ROLE_KEY) {
     $secret = Read-Host 'Supabase service_role key (hidden)' -AsSecureString
     $ptr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($secret)
@@ -17,7 +20,7 @@ if (-not $env:SUPABASE_SERVICE_ROLE_KEY) {
 if ($LASTEXITCODE -ne 0) { throw 'Dataset check failed' }
 & $py diagnose_connection.py
 $diagnostic = Get-Content -Raw connection-diagnostic.json | ConvertFrom-Json
-if ($diagnostic.status -ne 'OK' -or -not $diagnostic.expected_project) { throw 'Connection check failed' }
+if ($diagnostic.status -ne 'OK' -or -not $diagnostic.valid_supabase_url -or -not $diagnostic.expected_project -or $diagnostic.sparse_index_status -ne 'READY') { throw 'Connection or sparse index check failed' }
 $runDir = 'runs\reranking-' + (Get-Date -Format 'yyyyMMdd-HHmmss')
 Write-Host "Running four variants on 30 questions: $runDir"
 Write-Host 'Snapshot export and model startup may take several minutes.'
